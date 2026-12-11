@@ -18,6 +18,10 @@ exports.handler = async (event) => {
   const name = (body.name || "").toString().slice(0, 200).trim();
   const email = (body.email || "").toString().slice(0, 200).trim();
   const message = (body.message || "").toString().slice(0, 4000).trim();
+  const business = (body.business || "").toString().slice(0, 200).trim();
+  const businessType = (body.business_type || "").toString().slice(0, 120).trim();
+  const interest = (body.interest || "").toString().slice(0, 120).trim();
+  const phone = (body.phone || "").toString().slice(0, 60).trim();
 
   if (!name || !email || !message) {
     return json(400, { error: "Please fill in your name, email, and message." });
@@ -28,6 +32,13 @@ exports.handler = async (event) => {
 
   const to = process.env.CONTACT_TO_EMAIL || "hello@noemptychair.co";
   const RESEND_API_KEY = process.env.RESEND_API_KEY;
+
+  const extraLines = [
+    business ? `Business/event: ${business}` : "",
+    businessType ? `Type: ${businessType}` : "",
+    interest ? `Interested in: ${interest}` : "",
+    phone ? `Phone: ${phone}` : "",
+  ].filter(Boolean);
 
   if (RESEND_API_KEY) {
     try {
@@ -41,8 +52,8 @@ exports.handler = async (event) => {
           from: "No Empty Chair <onboarding@resend.dev>",
           to: [to],
           reply_to: email,
-          subject: `New inquiry from ${name}`,
-          text: `From: ${name} <${email}>\n\n${message}`,
+          subject: `New inquiry from ${name}${business ? " (" + business + ")" : ""}`,
+          text: `From: ${name} <${email}>\n${extraLines.join("\n")}\n\n${message}`,
         }),
       });
       if (!res.ok) {

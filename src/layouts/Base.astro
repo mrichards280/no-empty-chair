@@ -191,57 +191,6 @@ const jsonLd = {
       <input type="text" name="bot-field" />
     </form>
 
-    <form name="teardown" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
-      <input type="text" name="name" />
-      <input type="text" name="salon" />
-      <input type="text" name="email" />
-      <input type="text" name="years" />
-      <input type="text" name="website" />
-      <input type="text" name="instagram" />
-      <input type="text" name="filled_by" />
-      <input type="text" name="bot-field" />
-    </form>
-
-    <!-- Stage 2 of the Teardown: the welcome packet + access handoff sent
-         manually once payment's confirmed. Field names must match
-         src/pages/teardown/questionnaire.astro. -->
-    <form name="teardown-questionnaire" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
-      <input type="text" name="name" />
-      <input type="text" name="salon" />
-      <input type="email" name="email" />
-      <input type="text" name="platform" />
-      <input type="text" name="access_notes" />
-      <input type="text" name="filled_by" />
-      <input type="text" name="bot-field" />
-    </form>
-
-    <!-- Guarantees Netlify registers the "discovery" form + every column, even
-         if the /discovery intake page ever fails detection. Field names must
-         match src/pages/discovery.astro. -->
-    <form name="discovery" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
-      <input type="text" name="name" />
-      <input type="text" name="business_name" />
-      <input type="text" name="questions" />
-      <input type="email" name="email" />
-      <input type="tel" name="phone" />
-      <input type="text" name="bot-field" />
-    </form>
-
-    <!-- Same as "discovery" above, but for non-beauty leads submitted from
-         /discovery/general. Field names must match that page. -->
-    <form name="discovery-general" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
-      <input type="text" name="name" />
-      <input type="text" name="business_name" />
-      <input type="text" name="trade" />
-      <input type="text" name="city" />
-      <input type="text" name="instagram" />
-      <input type="text" name="anything_else" />
-      <input type="email" name="email" />
-      <input type="tel" name="phone" />
-      <input type="text" name="filled_by" />
-      <input type="text" name="bot-field" />
-    </form>
-
     <slot />
     <!-- Layout "Arrange" tool: only appears with ?edit or when enabled from /admin -->
     <script src="/demos/_tinker.js" defer></script>

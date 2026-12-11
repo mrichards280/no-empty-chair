@@ -26,9 +26,9 @@ function prettyLabel(key) {
   return words.map((w) => (ACRONYMS.has(w.toLowerCase()) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1))).join(" ");
 }
 const SECTION_ICONS = {
-  brand: "🏷️", hero: "🎯", strip: "📣", gap: "🔀", packages: "💼", consults: "🗓️",
-  alacarte: "🍽️", proof: "⭐", work: "🖼️", founder: "👤", process: "🔁",
-  faq: "❓", demos: "🎨", contact: "✉️", footer: "📄", radar: "📡",
+  brand: "🏷️", hero: "🎯", strip: "📣", whatItIs: "🔀", segments: "🎯",
+  services: "💼", proof: "⭐", work: "🖼️", founder: "👤", process: "🔁",
+  objection: "💬", faq: "❓", contact: "✉️", footer: "📄", radar: "📡",
 };
 
 /* ---------- field renderers ---------- */

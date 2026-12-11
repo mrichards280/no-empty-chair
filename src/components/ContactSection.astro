@@ -7,11 +7,7 @@ const { contact } = Astro.props;
     <div class="kicker">{contact.kicker}</div>
     <h2>{contact.title}</h2>
     <p>{contact.sub}</p>
-    <div class="cta-btns">
-      <a href="/teardown" class="btn">{contact.teardownCtaLabel || "Book my $200 teardown"}</a>
-      <a href="/discovery" class="btn dark">{contact.discoveryCtaLabel || "Book a free 15-min chat"}</a>
-    </div>
-    <p style="margin-top:24px;font-size:14px">
+    <p style="margin-top:4px;font-size:14px">
       Or DM <a href={contact.ig} target="_blank" rel="noopener noreferrer" style="color:var(--rose-deep);font-weight:600">{contact.igLabel}</a> on Instagram
     </p>
 
@@ -19,10 +15,30 @@ const { contact } = Astro.props;
       <div style="font-family:Marcellus,serif;font-size:20px;color:var(--plum);text-align:center">{contact.formHeading}</div>
       <label class="visually-hidden" for="nec-contact-name">Your name</label>
       <input id="nec-contact-name" name="name" autocomplete="name" required placeholder="Your name" />
+      <label class="visually-hidden" for="nec-contact-business">Business / event name</label>
+      <input id="nec-contact-business" name="business" autocomplete="organization" placeholder="Business / event name" />
+      <label class="visually-hidden" for="nec-contact-type">What kind of business?</label>
+      <select id="nec-contact-type" name="business_type">
+        <option value="">What kind of business?</option>
+        <option>Restaurant or bar</option>
+        <option>Event organizer</option>
+        <option>Local service business</option>
+        <option>Other</option>
+      </select>
+      <label class="visually-hidden" for="nec-contact-interest">What are you interested in?</label>
+      <select id="nec-contact-interest" name="interest">
+        <option value="">What are you interested in?</option>
+        <option>A monthly retainer</option>
+        <option>A one-off video or event coverage</option>
+        <option>A premium project</option>
+        <option>Not sure yet</option>
+      </select>
       <label class="visually-hidden" for="nec-contact-email">Your email</label>
       <input id="nec-contact-email" name="email" autocomplete="email" required type="email" placeholder="Your email" />
-      <label class="visually-hidden" for="nec-contact-message">Tell me about your salon</label>
-      <textarea id="nec-contact-message" name="message" required placeholder="Tell me about your salon"></textarea>
+      <label class="visually-hidden" for="nec-contact-phone">Your phone</label>
+      <input id="nec-contact-phone" name="phone" autocomplete="tel" type="tel" placeholder="Phone (optional)" />
+      <label class="visually-hidden" for="nec-contact-message">Tell me about your spot</label>
+      <textarea id="nec-contact-message" name="message" required placeholder="Tell me about your spot and what's coming up"></textarea>
       <button class="btn" type="submit" style="justify-self:center">{contact.formButton}</button>
       <div class="status" data-contact-status role="status" aria-live="polite" hidden></div>
     </form>
@@ -40,7 +56,11 @@ const { contact } = Astro.props;
       setStatus("Sending…");
       var data = {
         name: form.name.value,
+        business: form.business.value,
+        business_type: form.business_type.value,
+        interest: form.interest.value,
         email: form.email.value,
+        phone: form.phone.value,
         message: form.message.value,
       };
       fetch("/.netlify/functions/contact", {

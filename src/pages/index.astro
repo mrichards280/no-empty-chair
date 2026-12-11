@@ -2,7 +2,6 @@
 import Base from "../layouts/Base.astro";
 import ChairMark from "../components/ChairMark.astro";
 import ChairsFilling from "../components/ChairsFilling.astro";
-import CompanionDoc from "../components/CompanionDoc.astro";
 import ContactSection from "../components/ContactSection.astro";
 import RadarModal from "../components/RadarModal.astro";
 import { bookingHref } from "../lib/booking.js";
@@ -11,19 +10,6 @@ import content from "../../public/content.json";
 
 const c = content;
 const year = new Date().getFullYear();
-
-// Map a card's text to one of the brand line-icons in /public/icons.
-// Name-based so it survives reordering/editing in the admin.
-function alaIcon(name = "") {
-  const n = name.toLowerCase();
-  if (n.includes("template")) return "feed";
-  if (n.includes("reel")) return "reel";
-  if (n.includes("pinterest")) return "save";
-  if (n.includes("website") || n.includes("site")) return "website";
-  if (n.includes("team") || n.includes("sourced") || n.includes("photo") || n.includes("video")) return "shoot";
-  if (n.includes("voice") || n.includes("caption")) return "comment";
-  return "chair-mark";
-}
 ---
 <Base>
   <nav>
@@ -31,23 +17,12 @@ function alaIcon(name = "") {
       <a href="/" class="logo" aria-label={`${c.brand.name} ${c.brand.nameAccent}, home`}><span class="navmark" aria-hidden="true"><ChairMark size={24} /></span>{c.brand.name} <span>{c.brand.nameAccent}</span></a>
       <div class="navright">
         <ul class="navlinks" id="primary-nav">
-          <li class="hasmenu">
-            <button type="button" class="menutop" aria-expanded="false" aria-haspopup="true" aria-controls="services-menu">
-              Services <span class="caret" aria-hidden="true">▾</span>
-            </button>
-            <ul class="submenu" id="services-menu">
-              <li><a href="#services">Full Packages</a></li>
-              <li><a href="#consults">Consulting Only</a></li>
-              <li><a href="#alacarte">Individual Offerings</a></li>
-            </ul>
-          </li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#proof">Results</a></li>
-          <li><a href="#demos">Demos</a></li>
-          <li><a href="/work">Work</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
-        <a href="#contact" class="navbtn">Book now</a>
+        <a href="#contact" class="navbtn">Get a quote</a>
         <button type="button" class="navtoggle" aria-expanded="false" aria-controls="primary-nav">
           <span class="navtoggle-bars" aria-hidden="true"></span>
           <span class="visually-hidden">Menu</span>
@@ -78,102 +53,88 @@ function alaIcon(name = "") {
   {/* Decorative: line-art chairs filling with pastel figures — "no empty chair" */}
   <ChairsFilling />
 
-  {/* PROBLEM / PROMISE */}
+  {/* WHAT IT IS */}
   <section id="why">
     <div class="wrap">
       <div class="sec-head">
-        <div class="kicker">{c.gap.kicker}</div>
-        <h2>{c.gap.title}</h2>
-        <p>{c.gap.intro}</p>
+        <div class="kicker">{c.whatItIs.kicker}</div>
+        <h2>{c.whatItIs.title}</h2>
+        <p>{c.whatItIs.intro}</p>
       </div>
       <div class="split">
         <div class="col now">
-          <h3>{c.gap.nowTitle}</h3>
-          <ul>{c.gap.now.map((x) => <li>{x}</li>)}</ul>
+          <h3>{c.whatItIs.nowTitle}</h3>
+          <ul>{c.whatItIs.now.map((x) => <li>{x}</li>)}</ul>
         </div>
         <div class="col after glass">
-          <h3>{c.gap.afterTitle}</h3>
-          <ul>{c.gap.after.map((x) => <li>{x}</li>)}</ul>
+          <h3>{c.whatItIs.afterTitle}</h3>
+          <ul>{c.whatItIs.after.map((x) => <li>{x}</li>)}</ul>
         </div>
       </div>
     </div>
   </section>
 
-  {/* PACKAGES */}
+  {/* WHO IT'S FOR */}
+  <section id="segments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">{c.segments.kicker}</div>
+        <h2>{c.segments.title}</h2>
+        <p>{c.segments.intro}</p>
+      </div>
+      <div class="svc">
+        {c.segments.items.map((s) => (
+          <div class="card glass">
+            <h3>{s.name}</h3>
+            <p class="seg-who">{s.who}</p>
+            <p class="seg-think">{s.thinking}</p>
+            <p class="seg-pitch">"{s.pitch}"</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* SERVICES & PRICING */}
   <section id="services">
     <div class="wrap">
       <div class="sec-head">
-        <div class="kicker">{c.packages.kicker}</div>
-        <h2>{c.packages.title}</h2>
-        <p set:html={sanitizeRichText(c.packages.intro)}></p>
+        <div class="kicker">{c.services.kicker}</div>
+        <h2>{c.services.title}</h2>
+        <p>{c.services.intro}</p>
       </div>
       <div class="svc">
-        {c.packages.items.map((p) => (
+        {c.services.retainers.map((p) => (
           <div class={"card glass" + (p.featured ? " feat" : "")}>
             {p.tag ? <span class="tag">{p.tag}</span> : null}
             <h3>{p.name}</h3>
-            <div class="from">{p.from}</div>
+            <div class="from">{p.price}</div>
+            <p class="seg-who">{p.videos} · {p.shoots}</p>
             <ul>{p.bullets.map((b) => <li>{b}</li>)}</ul>
-            <a class="btn" style="display:block;text-align:center" href={bookingHref(c.contact.bookingEmail, p.name)}>Book {p.name}</a>
+            <a class="btn" style="display:block;text-align:center" href={bookingHref(c.contact.email, p.name)}>Book {p.name}</a>
           </div>
         ))}
       </div>
-      <div class="retainer-note"><b>{c.packages.retainerNote}</b></div>
-    </div>
-  </section>
+      <div class="retainer-note"><b>{c.services.retainerNote}</b></div>
 
-  {/* CONSULTS */}
-  <section id="consults">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="kicker">{c.consults.kicker}</div>
-        <h2>{c.consults.title}</h2>
-        <p set:html={sanitizeRichText(c.consults.intro)}></p>
+      <div class="sec-head" style="margin-top:50px">
+        <h2 style="font-size:28px">{c.services.oneOffs.title}</h2>
       </div>
-      <div class="svc">
-        {c.consults.items.map((p) => (
-          <div class="card glass">
-            <h3>{p.name}</h3>
-            <div class="from">{p.from}</div>
-            <ul>{p.bullets.map((b) => <li>{b}</li>)}</ul>
-            <a class="btn" style="display:block;text-align:center" href={bookingHref(c.contact.bookingEmail, p.name)}>Book the {p.name}</a>
+      <div class="oneoffs">
+        {c.services.oneOffs.items.map((o) => (
+          <div class="oneoff glass">
+            <span class="oneoff-name">{o.name}</span>
+            <span class="oneoff-price">{o.price}</span>
           </div>
         ))}
       </div>
-      <div class="retainer-note"><b>{c.consults.intensiveNote}</b></div>
-      {c.consults.addonNote ? (
-        <>
-          <CompanionDoc />
-          <div class="addon-note">{c.consults.addonNote}</div>
-        </>
-      ) : null}
+
+      <div class="retainer-note" style="margin-top:26px">
+        <h3 style="font-family:Marcellus,serif;font-size:20px;color:var(--plum);margin-bottom:8px">{c.services.premium.title}</h3>
+        <p style="font-size:14.5px;color:var(--plum-soft);margin:0">{c.services.premium.desc}</p>
+      </div>
     </div>
   </section>
-
-  {/* À LA CARTE */}
-  {c.alacarte ? (
-    <section id="alacarte">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="kicker">{c.alacarte.kicker}</div>
-          <h2 set:html={sanitizeRichText(c.alacarte.title.replace(/\?\s+/, "?<br>"))}></h2>
-          <p set:html={sanitizeRichText(c.alacarte.intro)}></p>
-        </div>
-        <div class="ala">
-          {c.alacarte.items.map((a) => (
-            <div class="ala-item glass">
-              <img class="ala-icon" src={`/icons/nec-${alaIcon(a.name)}-line.svg`} alt="" width="40" height="40"/>
-              <h3>{a.name}</h3>
-              <p>{a.desc}</p>
-            </div>
-          ))}
-        </div>
-        <div style="text-align:center;margin-top:30px">
-          <a href={c.alacarte.ctaHref} class="btn">{c.alacarte.ctaLabel}</a>
-        </div>
-      </div>
-    </section>
-  ) : null}
 
   {/* RESULTS + WORK (merged) */}
   <section id="proof">
@@ -214,44 +175,6 @@ function alaIcon(name = "") {
     </div>
   </section>
 
-  {/* DEMOS */}
-  {c.demos ? (
-    <section id="demos">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="kicker">{c.demos.kicker}</div>
-          <h2>{c.demos.title}</h2>
-          <p>{c.demos.intro}</p>
-        </div>
-        <div class="demo-carousel" data-demo-carousel>
-          <div class="demo-track">
-            {c.demos.items.map((d) => (
-              <a class="democard glass" href={d.href} target="_blank" rel="noopener noreferrer">
-                <div class="demothumb" style={`background-image:url(${d.image})`}>
-                  <span class="demopill">Live demo</span>
-                </div>
-                <div class="demobody">
-                  <h3>{d.name}</h3>
-                  <div class="demotag">{d.tagline}</div>
-                  <p>{d.desc}</p>
-                  <span class="go">View the demo →</span>
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
-        <div class="demo-controls">
-          <button type="button" class="demo-pause" data-demo-pause aria-pressed="false">
-            <span aria-hidden="true">❚❚</span><span data-demo-pause-label>Pause gallery</span>
-          </button>
-        </div>
-        <div style="text-align:center;margin-top:26px">
-          <a href="/work" class="btn ghost">See all concepts →</a>
-        </div>
-      </div>
-    </section>
-  ) : null}
-
   {/* FOUNDER */}
   <section id="about" class="founder">
     <div class="wrap">
@@ -277,7 +200,7 @@ function alaIcon(name = "") {
         <div class="kicker">{c.process.kicker}</div>
         <h2>{c.process.title}</h2>
       </div>
-      <div class="proc">
+      <div class="proc proc-5">
         {c.process.steps.map((s) => (
           <div class="pstep">
             <div class="num">{s.num}</div>
@@ -288,6 +211,22 @@ function alaIcon(name = "") {
       </div>
     </div>
   </section>
+
+  {/* OBJECTION HANDLING */}
+  {c.objection ? (
+    <section id="objection">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="kicker">{c.objection.kicker}</div>
+          <h2>{c.objection.title}</h2>
+        </div>
+        <div class="objection-body">
+          {c.objection.paragraphs.map((p) => <p>{p}</p>)}
+        </div>
+        <div class="retainer-note"><b>{c.objection.oneLiner}</b></div>
+      </div>
+    </section>
+  ) : null}
 
   {/* FAQ — static copy + tiny enhancement script (see script below) */}
   {c.faq ? (
@@ -500,105 +439,5 @@ function alaIcon(name = "") {
       { rootMargin: "-70px 0px 0px 0px", threshold: 0 }
     );
     io.observe(hero);
-  })();
-</script>
-
-{/* Demos gallery: natively scrollable (swipe / trackpad / mouse-drag), with a
-    seamless infinite loop, and auto-advance that runs only while idle — it
-    pauses the moment you interact and resumes a few seconds later. */}
-<script is:inline>
-  (function () {
-    var car = document.querySelector("[data-demo-carousel]");
-    if (!car) return;
-    var track = car.querySelector(".demo-track");
-    var originals = Array.prototype.slice.call(track.children);
-    var N = originals.length;
-    if (N < 2) return;
-    var GAP = 20;
-
-    function mkClones() {
-      var f = document.createDocumentFragment();
-      originals.forEach(function (c) {
-        var k = c.cloneNode(true);
-        k.setAttribute("aria-hidden", "true");
-        k.setAttribute("tabindex", "-1");
-        f.appendChild(k);
-      });
-      return f;
-    }
-    // [ prepend clones ][ originals ][ append clones ] for seamless looping
-    track.appendChild(mkClones());
-    track.insertBefore(mkClones(), track.firstChild);
-
-    function step() { return track.children[0].getBoundingClientRect().width + GAP; }
-    function groupW() { return step() * N; }
-    function center() { car.scrollLeft = groupW(); }
-    requestAnimationFrame(center);
-    window.addEventListener("load", center);
-
-    // Keep the scroll position within the middle (originals) band; the jump is
-    // instant and invisible because the clones are identical.
-    function normalize() {
-      var g = groupW();
-      if (car.scrollLeft < g * 0.5) car.scrollLeft += g;
-      else if (car.scrollLeft >= g * 1.5) car.scrollLeft -= g;
-    }
-    var raf = null;
-    car.addEventListener("scroll", function () {
-      if (raf) return;
-      raf = requestAnimationFrame(function () { raf = null; normalize(); });
-    });
-
-    // Auto-advance only while idle.
-    var timer = null, idle = null;
-    function advance() { car.scrollBy({ left: step(), behavior: "smooth" }); }
-    function start() { if (!timer && !reduce) timer = setInterval(advance, 3000); }
-    function stop() { if (timer) { clearInterval(timer); timer = null; } }
-    function nudgeIdle() { stop(); clearTimeout(idle); idle = setTimeout(start, 3500); }
-    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    car.addEventListener("mouseenter", stop);
-    car.addEventListener("mouseleave", function () { clearTimeout(idle); start(); });
-    ["pointerdown", "touchstart", "wheel", "keydown"].forEach(function (ev) {
-      car.addEventListener(ev, nudgeIdle, { passive: true });
-    });
-    window.addEventListener("resize", function () { requestAnimationFrame(center); });
-
-    // Mouse drag-to-scroll (touch/trackpad already scroll natively).
-    var down = false, startX = 0, startLeft = 0, moved = 0;
-    car.addEventListener("pointerdown", function (e) {
-      if (e.pointerType === "mouse" && e.button !== 0) return;
-      down = true; moved = 0; startX = e.clientX; startLeft = car.scrollLeft;
-    });
-    car.addEventListener("pointermove", function (e) {
-      if (!down) return;
-      var dx = e.clientX - startX;
-      if (Math.abs(dx) > 4) { moved = Math.abs(dx); car.classList.add("dragging"); }
-      car.scrollLeft = startLeft - dx;
-    });
-    function endDrag() { down = false; setTimeout(function () { car.classList.remove("dragging"); }, 0); }
-    car.addEventListener("pointerup", endDrag);
-    car.addEventListener("pointercancel", endDrag);
-    car.addEventListener("pointerleave", function () { if (down) endDrag(); });
-    // suppress the click that ends a drag so cards don't navigate on a drag
-    car.addEventListener("click", function (e) { if (moved > 6) { e.preventDefault(); e.stopPropagation(); } }, true);
-
-    // Explicit pause control (WCAG 2.2.2) — keyboard and touch reachable.
-    var pauseBtn = document.querySelector("[data-demo-pause]");
-    var paused = false;
-    if (pauseBtn) {
-      var label = pauseBtn.querySelector("[data-demo-pause-label]");
-      pauseBtn.addEventListener("click", function () {
-        paused = !paused;
-        pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
-        if (label) label.textContent = paused ? "Play gallery" : "Pause gallery";
-        if (paused) { stop(); clearTimeout(idle); } else { start(); }
-      });
-    }
-    // keep the pause button authoritative over the idle auto-resume
-    var _start = start;
-    start = function () { if (!paused) _start(); };
-
-    start();
   })();
 </script>
