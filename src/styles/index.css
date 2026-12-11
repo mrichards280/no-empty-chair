@@ -347,6 +347,9 @@ html.intro-done .hero .actions { animation: none; }
 .hero-photo { min-height: min(78vh, 720px); display: flex; align-items: flex-end; background: #2a2230; }
 .hero-photo .hero-bg, .hero-photo .hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero-photo .hero-bg img { object-fit: cover; object-position: 70% 40%; }
+.hero-slides img { object-fit: cover; object-position: var(--pos, 50% 40%); opacity: 0; transition: opacity 0.9s ease; }
+.hero-slides img.is-on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .hero-slides img { transition: none; } }
 .hero-photo::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(180deg, rgba(34, 26, 38, 0.15) 0%, rgba(34, 26, 38, 0.35) 45%, rgba(34, 26, 38, 0.82) 100%);
@@ -356,6 +359,7 @@ html.intro-done .hero .actions { animation: none; }
 @media (max-width: 760px) {
   .hero-photo { min-height: 82vh; }
   .hero-photo .hero-bg img { object-position: 50% 30%; }
+  .hero-slides img { object-position: var(--pos-m, 50% 35%); }
   .hero-photo .wrap { padding-bottom: 48px; }
 }
 

@@ -33,15 +33,23 @@ const year = new Date().getFullYear();
 
   <main id="main">
   {/* HERO */}
-  <header class={c.hero.photo ? "hero hero-photo" : "hero"}>
-    {c.hero.photo ? (
+  <header class={c.hero.photo || c.hero.slides?.length ? "hero hero-photo" : "hero"}>
+    {c.hero.slides?.length ? (
+      <div class="hero-bg hero-slides" data-hero-slides>
+        {c.hero.slides.map((sl, i) => (
+          <img src={sl.src} alt={sl.alt || ""} class={i === 0 ? "is-on" : undefined}
+            style={`--pos:${sl.pos || "50% 40%"};--pos-m:${sl.posMobile || sl.pos || "50% 35%"}`}
+            fetchpriority={i === 0 ? "high" : undefined} decoding="async" />
+        ))}
+      </div>
+    ) : c.hero.photo ? (
       <picture class="hero-bg">
         {c.hero.photoMobile ? <source media="(max-width: 760px)" srcset={c.hero.photoMobile} /> : null}
         <img src={c.hero.photo} alt={c.hero.photoAlt || ""} fetchpriority="high" decoding="async" />
       </picture>
     ) : null}
     <div class="wrap">
-      <div class="chairmark">{c.hero.photo ? <ChairMark size={84} stroke="#fbf3ee" orb="#e6b8c6" /> : <ChairMark size={84} />}</div>
+      <div class="chairmark">{c.hero.photo || c.hero.slides?.length ? <ChairMark size={84} stroke="#fbf3ee" orb="#e6b8c6" /> : <ChairMark size={84} />}</div>
       <h1>{c.hero.title}</h1>
     </div>
   </header>
@@ -311,6 +319,22 @@ const year = new Date().getFullYear();
     so crawlers read them). This script toggles open/closed and persists the
     open set to localStorage["nec-faq-open"], reproducing the old React behavior
     with almost no JS. */}
+<script is:inline>
+  // Hero slideshow: one photo every 3 seconds. Holds on the first photo for reduced motion.
+  (function () {
+    var box = document.querySelector("[data-hero-slides]");
+    if (!box) return;
+    var imgs = box.querySelectorAll("img");
+    if (imgs.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var i = 0;
+    setInterval(function () {
+      if (document.hidden) return;
+      imgs[i].classList.remove("is-on");
+      i = (i + 1) % imgs.length;
+      imgs[i].classList.add("is-on");
+    }, 3000);
+  })();
+</script>
 <script is:inline>
   (function () {
     var KEY = "nec-faq-open";
