@@ -14,6 +14,11 @@
     "secondaryCtaLabel": "See pricing",
     "secondaryCtaHref": "#services"
   },
+  "strip": {
+    "text": "Your place is already worth showing up for. Let's make the ",
+    "bold": "feed",
+    "tail": " prove it."
+  },
   "whatItIs": {
     "kicker": "What it is",
     "title": "Vertical video shot at your place, with your staff and customers",
@@ -260,17 +265,17 @@
     "ig": "https://instagram.com/noemptychair"
   },
   "radar": {
-    "enabled": false,
-    "eyebrow": "",
+    "enabled": true,
+    "eyebrow": "Psst…",
     "headline": "Is your spot on the radar yet?",
-    "sub": "",
+    "sub": "No Empty Chair is always scouting Atlanta restaurants, bars, and events worth showing up for. Drop your details and find out if it already has an eye on you.",
     "businessLabel": "Business / event name",
     "instagramLabel": "Instagram handle",
     "contactLabel": "Best email or phone",
-    "button": "Send",
-    "successHeadline": "Got it.",
-    "successBody": "I'll be in touch.",
+    "button": "Check now",
+    "successHeadline": "Oh, we've noticed you.",
+    "successBody": "You're officially on the No Empty Chair radar. Keep an eye on your inbox, a reply is coming soon.",
     "delaySeconds": 8,
-    "reopenLabel": ""
+    "reopenLabel": "On our radar?"
   }
 }

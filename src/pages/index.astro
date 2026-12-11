@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import ChairMark from "../components/ChairMark.astro";
+import ChairsFilling from "../components/ChairsFilling.astro";
 import ContactSection from "../components/ContactSection.astro";
 import RadarModal from "../components/RadarModal.astro";
 import { bookingHref } from "../lib/booking.js";
@@ -46,6 +47,11 @@ const year = new Date().getFullYear();
       </div>
     </div>
   </header>
+
+  <div class="strip">{c.strip.text}<b>{c.strip.bold}</b>{c.strip.tail}</div>
+
+  {/* Line-art chairs filling with pastel figures — "no empty chair" */}
+  <ChairsFilling />
 
   {/* WHAT IT IS */}
   <section id="why">

@@ -103,10 +103,11 @@ Light Work); the copy around them can't. If a sentence could be deleted
 without the reader losing a fact, delete it.
 
 **Graphics.** Every visual element has a job: it shows the work, carries
-information, or helps someone act. No decorative illustrations, slogan
-banners, or gimmick widgets that exist only to look nice. The logo stays (it
-identifies the brand); a row of decorative chairs does not. If removing a
-graphic loses nothing the reader needed, remove it.
+information, helps someone act, or adds charm and brand personality. Being
+cute is a real purpose: the chair+orb logo, the slogan strip under the hero,
+the filling-chairs row, and the "On our radar?" popup all stay for exactly
+that reason. What doesn't belong is clutter: visuals added just to fill
+space, that compete with the content, or that cram too much into one spot.
 
 ## UI/UX rules (apply to every build)
 
