@@ -33,9 +33,15 @@ const year = new Date().getFullYear();
 
   <main id="main">
   {/* HERO */}
-  <header class="hero">
+  <header class={c.hero.photo ? "hero hero-photo" : "hero"}>
+    {c.hero.photo ? (
+      <picture class="hero-bg">
+        {c.hero.photoMobile ? <source media="(max-width: 760px)" srcset={c.hero.photoMobile} /> : null}
+        <img src={c.hero.photo} alt={c.hero.photoAlt || ""} fetchpriority="high" decoding="async" />
+      </picture>
+    ) : null}
     <div class="wrap">
-      <div class="chairmark"><ChairMark size={84} /></div>
+      <div class="chairmark">{c.hero.photo ? <ChairMark size={84} stroke="#fbf3ee" orb="#e6b8c6" /> : <ChairMark size={84} />}</div>
       <h1>{c.hero.title}</h1>
     </div>
   </header>
@@ -163,6 +169,35 @@ const year = new Date().getFullYear();
         ))}
       </div>
       {c.work.note ? <p class="proof-note">{c.work.note}</p> : null}
+
+      {c.work.clips && c.work.clips.length ? (
+        <>
+          <h3 class="clips-title">{c.work.clipsTitle}</h3>
+          <ul class="clips">
+            {c.work.clips.map((v) => (
+              <li class="clip">
+                <video
+                  class="clip-video"
+                  src={v.video}
+                  poster={v.poster}
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  aria-label={`${v.title}, ${v.desc}`}
+                ></video>
+                <button type="button" class="clip-toggle" aria-pressed="false" aria-label={`Play ${v.title}`}>
+                  <span class="clip-icon" aria-hidden="true"></span>
+                </button>
+                <div class="clip-cap">
+                  <b>{v.title}</b>
+                  <span>{v.desc}</span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
     </div>
   </section>
 
@@ -414,6 +449,45 @@ const year = new Date().getFullYear();
       { threshold: 0.6 }
     );
     io.observe(tag);
+  })();
+</script>
+
+{/* Past-work clips: play muted while on screen; the button pauses/plays. No
+    autoplay under prefers-reduced-motion — the poster shows until pressed. */}
+<script is:inline>
+  (function () {
+    var clips = document.querySelectorAll(".clip");
+    if (!clips.length) return;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function sync(li, playing) {
+      var btn = li.querySelector(".clip-toggle");
+      var title = li.querySelector(".clip-cap b").textContent;
+      li.classList.toggle("is-playing", playing);
+      btn.setAttribute("aria-pressed", playing ? "true" : "false");
+      btn.setAttribute("aria-label", (playing ? "Pause " : "Play ") + title);
+    }
+    clips.forEach(function (li) {
+      var v = li.querySelector("video");
+      var btn = li.querySelector(".clip-toggle");
+      v.addEventListener("play", function () { sync(li, true); });
+      v.addEventListener("pause", function () { sync(li, false); });
+      btn.addEventListener("click", function () {
+        li.dataset.userPaused = v.paused ? "" : "1";
+        if (v.paused) { v.play().catch(function () {}); } else { v.pause(); }
+      });
+    });
+    if (reduce || !("IntersectionObserver" in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var li = e.target, v = li.querySelector("video");
+        if (e.isIntersecting) {
+          if (!li.dataset.userPaused) v.play().catch(function () {});
+        } else if (!v.paused) {
+          v.pause();
+        }
+      });
+    }, { threshold: 0.5 });
+    clips.forEach(function (li) { io.observe(li); });
   })();
 </script>
 

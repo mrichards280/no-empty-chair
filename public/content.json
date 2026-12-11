@@ -5,7 +5,10 @@
     "studioLine": "Social Content Studio · Atlanta"
   },
   "hero": {
-    "title": "Social content for Atlanta spots."
+    "title": "Social content for Atlanta spots.",
+    "photo": "https://res.cloudinary.com/djrmz717j/image/upload/f_auto,q_auto,w_2000/no-empty-chair/site/hero-red-carpet.jpg",
+    "photoMobile": "https://res.cloudinary.com/djrmz717j/image/upload/f_auto,q_auto,c_fill,ar_3:4,g_xy_center,x_1650,y_800,w_900/no-empty-chair/site/hero-red-carpet.jpg",
+    "photoAlt": "Makayla Richards filming an interview on her phone at an Atlanta Film Society red carpet"
   },
   "strip": {
     "text": "Your place is already worth showing up for. Let's make the ",
@@ -98,11 +101,26 @@
     "addons": {
       "title": "Add-ons",
       "items": [
-        { "name": "Extra vertical video", "price": "from $150" },
-        { "name": "Event recap (3 clips)", "price": "from $450" },
-        { "name": "Live event coverage", "price": "$125–150/hr, 2-hr min" },
-        { "name": "Content audit or strategy session", "price": "$100/hr" },
-        { "name": "One-time page refresh", "price": "custom quote" }
+        {
+          "name": "Extra vertical video",
+          "price": "from $150"
+        },
+        {
+          "name": "Event recap (3 clips)",
+          "price": "from $450"
+        },
+        {
+          "name": "Live event coverage",
+          "price": "$125–150/hr, 2-hr min"
+        },
+        {
+          "name": "Content audit or strategy session",
+          "price": "$100/hr"
+        },
+        {
+          "name": "One-time page refresh",
+          "price": "custom quote"
+        }
       ]
     },
     "premium": {
@@ -145,10 +163,22 @@
     "kicker": "Track record",
     "title": "Results from past work",
     "stats": [
-      { "n": "39M", "l": "cross-platform views · 90 days" },
-      { "n": "8.1M", "l": "Instagram reel plays" },
-      { "n": "65.4%", "l": "avg video retention" },
-      { "n": "Top 2%", "l": "producer across TEGNA" }
+      {
+        "n": "39M",
+        "l": "cross-platform views · 90 days"
+      },
+      {
+        "n": "8.1M",
+        "l": "Instagram reel plays"
+      },
+      {
+        "n": "65.4%",
+        "l": "avg video retention"
+      },
+      {
+        "n": "Top 2%",
+        "l": "producer across TEGNA"
+      }
     ],
     "awardsLine": "Regional Murrow Award · 2× Emmy nominated · #1 post volume across TEGNA"
   },
@@ -180,6 +210,33 @@
         "href": "https://www.instagram.com/reel/DV9FyXdiMNp/",
         "image": ""
       }
+    ],
+    "clipsTitle": "On the job",
+    "clips": [
+      {
+        "title": "MLB All-Star red carpet",
+        "desc": "Truist Park",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-allstar-red-carpet.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-allstar-red-carpet.jpg"
+      },
+      {
+        "title": "Restaurant shoot",
+        "desc": "Behind the scenes",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-restaurant-shoot.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-restaurant-shoot.jpg"
+      },
+      {
+        "title": "Meals on Wheels Atlanta gala",
+        "desc": "A Meal to Remember",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-mow-gala-1.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mow-gala-1.jpg"
+      },
+      {
+        "title": "Meals on Wheels Atlanta gala",
+        "desc": "Guest arrivals",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-mow-gala-2.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mow-gala-2.jpg"
+      }
     ]
   },
   "founder": {
@@ -187,7 +244,12 @@
     "name": "Makayla Richards",
     "photo": "https://res.cloudinary.com/djrmz717j/image/upload/v1784690911/tiodzg4cpfanrxsg0gwu.jpg",
     "monogram": "M",
-    "badges": ["Emmy-nominated ×2", "Murrow Award winner", "Vertical video producer", "Former bartender"],
+    "badges": [
+      "Emmy-nominated ×2",
+      "Murrow Award winner",
+      "Vertical video producer",
+      "Former bartender"
+    ],
     "paragraphs": [
       "I'm a network-level vertical video producer: Regional Murrow Award winner and two-time Southeast Emmy nominee.",
       "I also bartended, so I know how restaurants and bars actually run.",
