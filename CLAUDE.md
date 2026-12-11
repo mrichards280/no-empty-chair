@@ -102,6 +102,10 @@ rewritten. Product names can carry personality (On Repeat, The Big Night,
 Light Work); the copy around them can't. If a sentence could be deleted
 without the reader losing a fact, delete it.
 
+**Headings.** Section headings are 7 words or fewer and tell the reader what
+the section is ("What it costs", "How a month works", "FAQ"). The hero is the
+logo plus who we are in 5 words: "Social content for Atlanta spots."
+
 **Graphics.** Every visual element has a job: it shows the work, carries
 information, helps someone act, or adds charm and brand personality. Being
 cute is a real purpose: the chair+orb logo, the slogan strip under the hero,

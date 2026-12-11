@@ -5,14 +5,7 @@
     "studioLine": "Social Content Studio · Atlanta"
   },
   "hero": {
-    "eyebrow": "Social content · Atlanta",
-    "title": "Social content that keeps",
-    "titleEm": "every spot full.",
-    "sub": "Vertical video for restaurants, bars, event organizers, and local businesses. I shoot it, edit it, and post it.",
-    "primaryCtaLabel": "Get a quote",
-    "primaryCtaHref": "#contact",
-    "secondaryCtaLabel": "See pricing",
-    "secondaryCtaHref": "#services"
+    "title": "Social content for Atlanta spots."
   },
   "strip": {
     "text": "Your place is already worth showing up for. Let's make the ",
@@ -21,7 +14,7 @@
   },
   "whatItIs": {
     "kicker": "What it is",
-    "title": "Vertical video shot at your place, with your staff and customers",
+    "title": "Vertical video of your place and people",
     "intro": "Not ads or commercials. Cinematic shoots are available as a premium project.",
     "nowTitle": "Not included",
     "now": [
