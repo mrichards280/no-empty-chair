@@ -1,7 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 import ChairMark from "../components/ChairMark.astro";
-import ChairsFilling from "../components/ChairsFilling.astro";
 import ContactSection from "../components/ContactSection.astro";
 import RadarModal from "../components/RadarModal.astro";
 import { bookingHref } from "../lib/booking.js";
@@ -48,11 +47,6 @@ const year = new Date().getFullYear();
     </div>
   </header>
 
-  <div class="strip">{c.strip.text}<b>{c.strip.bold}</b>{c.strip.tail}</div>
-
-  {/* Decorative: line-art chairs filling with pastel figures — "no empty chair" */}
-  <ChairsFilling />
-
   {/* WHAT IT IS */}
   <section id="why">
     <div class="wrap">
@@ -80,15 +74,14 @@ const year = new Date().getFullYear();
       <div class="sec-head">
         <div class="kicker">{c.segments.kicker}</div>
         <h2>{c.segments.title}</h2>
-        <p>{c.segments.intro}</p>
+        {c.segments.intro ? <p>{c.segments.intro}</p> : null}
       </div>
       <div class="svc">
         {c.segments.items.map((s) => (
           <div class="card glass">
             <h3>{s.name}</h3>
             <p class="seg-who">{s.who}</p>
-            <p class="seg-think">{s.thinking}</p>
-            <p class="seg-pitch">"{s.pitch}"</p>
+            {s.usually ? <p class="seg-pitch">{s.usually}</p> : null}
           </div>
         ))}
       </div>
@@ -101,7 +94,7 @@ const year = new Date().getFullYear();
       <div class="sec-head">
         <div class="kicker">{c.services.kicker}</div>
         <h2>{c.services.title}</h2>
-        <p>{c.services.intro}</p>
+        {c.services.intro ? <p>{c.services.intro}</p> : null}
       </div>
       <div class="svc">
         {c.services.offers.map((p) => (
@@ -142,7 +135,7 @@ const year = new Date().getFullYear();
       <div class="sec-head">
         <div class="kicker">{c.proof.kicker}</div>
         <h2>{c.proof.title}</h2>
-        <p>{c.proof.intro}</p>
+        {c.proof.intro ? <p>{c.proof.intro}</p> : null}
       </div>
       <div class="stats">
         {c.proof.stats.map((s) => (
@@ -157,7 +150,7 @@ const year = new Date().getFullYear();
       <div class="sec-head" style="margin-top:64px">
         <div class="kicker">{c.work.kicker}</div>
         <h2>{c.work.title}</h2>
-        <p>{c.work.intro}</p>
+        {c.work.intro ? <p>{c.work.intro}</p> : null}
       </div>
       <div class="svc">
         {c.work.items.map((w) => (
@@ -171,7 +164,7 @@ const year = new Date().getFullYear();
           </a>
         ))}
       </div>
-      <p class="proof-note">{c.work.note}</p>
+      {c.work.note ? <p class="proof-note">{c.work.note}</p> : null}
     </div>
   </section>
 
@@ -223,7 +216,7 @@ const year = new Date().getFullYear();
         <div class="objection-body">
           {c.objection.paragraphs.map((p) => <p>{p}</p>)}
         </div>
-        <div class="retainer-note"><b>{c.objection.oneLiner}</b></div>
+        {c.objection.oneLiner ? <div class="retainer-note"><b>{c.objection.oneLiner}</b></div> : null}
       </div>
     </section>
   ) : null}

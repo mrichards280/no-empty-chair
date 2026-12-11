@@ -91,6 +91,23 @@ helper. A true visual page-builder (drag blocks on a grid, resize, mixed content
 types) is a separate project — the right fit is a git-based block editor like
 **Puck** or **TinaCMS**, not extending the Arrange tool.
 
+## No fluff, anywhere: copy and graphics
+
+**Copy.** Every page, section, heading, label, and button says the plain
+thing. No clever taglines standing in for information, no rhetorical setups
+("Built around who you are, not how much you spend"), no sell-copy wrappers
+around a list that already speaks for itself. A pricing section is titled
+like a pricing section; an intro that only restates the heading gets cut, not
+rewritten. Product names can carry personality (On Repeat, The Big Night,
+Light Work); the copy around them can't. If a sentence could be deleted
+without the reader losing a fact, delete it.
+
+**Graphics.** Every visual element has a job: it shows the work, carries
+information, or helps someone act. No decorative illustrations, slogan
+banners, or gimmick widgets that exist only to look nice. The logo stays (it
+identifies the brand); a row of decorative chairs does not. If removing a
+graphic loses nothing the reader needed, remove it.
+
 ## UI/UX rules (apply to every build)
 
 **Interactive elements are real elements.** Anything clickable is a `<button>`

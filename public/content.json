@@ -5,267 +5,251 @@
     "studioLine": "Social Content Studio · Atlanta"
   },
   "hero": {
-    "eyebrow": "Social Content Studio · Atlanta",
+    "eyebrow": "Social content · Atlanta",
     "title": "Social content that keeps",
     "titleEm": "every spot full.",
-    "sub": "Feed-native vertical video for restaurants, bars, event organizers, and local businesses. Real staff, real customers, real nights, shot and posted without you having to do it yourself.",
+    "sub": "Vertical video for restaurants, bars, event organizers, and local businesses. I shoot it, edit it, and post it.",
     "primaryCtaLabel": "Get a quote",
     "primaryCtaHref": "#contact",
     "secondaryCtaLabel": "See pricing",
     "secondaryCtaHref": "#services"
   },
-  "strip": {
-    "text": "Your place is already worth showing up for. Let's make the ",
-    "bold": "feed",
-    "tail": " prove it."
-  },
   "whatItIs": {
-    "kicker": "What this is",
-    "title": "Not commercials. Content that looks like it belongs on the feed.",
-    "intro": "The work is vertical, quick, and real: real staff, real customers, real nights. Polished cinematic work exists too, but only as a premium add-on, never the default.",
-    "nowTitle": "Without it",
+    "kicker": "What it is",
+    "title": "Vertical video shot at your place, with your staff and customers",
+    "intro": "Not ads or commercials. Cinematic shoots are available as a premium project.",
+    "nowTitle": "Not included",
     "now": [
-      "A feed that's gone quiet since opening week",
-      "Big nights nobody outside the room ever saw",
-      "An owner trying to shoot, edit, and post between everything else",
-      "A page that doesn't match how good the place actually is",
-      "People discovering you by accident instead of on purpose"
+      "Ads or commercials",
+      "Stock footage",
+      "AI-generated video",
+      "Scripted actors"
     ],
-    "afterTitle": "With No Empty Chair",
+    "afterTitle": "Included",
     "after": [
-      "A steady stream of feed-native clips, every month",
-      "Real-time coverage on the nights that actually matter",
-      "Someone who shows up, shoots it, edits it, and posts it",
-      "A page that makes people want to be in that room",
-      "A reason to check the feed before deciding where to go"
+      "Shooting at your location",
+      "Editing and captions",
+      "Scheduling and posting",
+      "Staff phone clips, edited in",
+      "A monthly report on what performed"
     ]
   },
   "segments": {
     "kicker": "Who it's for",
-    "title": "Three kinds of places, one job",
-    "intro": "Restaurants and bars usually put 3% to 6% of revenue toward marketing, so a busy spot can afford a retainer and a struggling one probably can't. Budget gets qualified early, no awkwardness either way.",
+    "title": "Restaurants, bars, events, and local businesses",
     "items": [
+      {
+        "name": "Restaurants & bars",
+        "who": "New openings and existing spots with quiet feeds",
+        "usually": "Usually On Repeat, plus The Big Night for launches"
+      },
       {
         "name": "Event organizers",
         "who": "Promoters, pop-ups, markets, brunch parties, concert and comedy nights",
-        "thinking": "“I need this to sell out and I'm doing everything myself.”",
-        "pitch": "I'll help you sell out this one, and the next one."
-      },
-      {
-        "name": "Restaurants & bars",
-        "who": "New openings and existing spots with stale feeds",
-        "thinking": "“I know I need social, I don't have time, and agencies have burned me.”",
-        "pitch": "Show people what it actually feels like to be here."
+        "usually": "Usually The Big Night per event"
       },
       {
         "name": "Local service businesses",
-        "who": "Laundromats, barbershops, car washes and similar",
-        "thinking": "“Is Instagram even worth it for me?”",
-        "pitch": "Make your page look as good as your business actually is."
+        "who": "Laundromats, barbershops, car washes, and similar",
+        "usually": "Usually Light Work"
       }
     ]
   },
   "services": {
     "kicker": "Services & pricing",
-    "title": "Built around who you are, not how much you spend",
-    "intro": "Three different jobs, three different shapes. Need more than yours includes? Add it on, there's no bigger tier to upsell you into.",
+    "title": "What it costs",
     "offers": [
       {
-        "name": "The Regular",
-        "for": "Restaurants & bars",
+        "name": "On Repeat",
+        "for": "Ongoing monthly content",
         "price": "$1,500/mo",
         "spec": "8 to 10 videos a month · 1 shoot, about 2 hours",
         "bullets": [
-          "Captions on every post, posting schedule handled",
+          "Captions and posting schedule",
           "Staff phone clips, edited",
-          "Specials, deals, event promos, launch content for openings",
-          "New menus & big nights covered",
+          "Specials, deals, event promos, launch content",
+          "New menus and big nights covered",
           "Monthly performance report"
         ]
       },
       {
-        "name": "The Sellout",
-        "for": "Event organizers",
+        "name": "The Big Night",
+        "for": "One event",
         "price": "from $600/event",
         "spec": "Live coverage + next-day recap",
         "bullets": [
           "Real-time Stories during the event, 10 to 15 frames",
           "Reposts of guests who tag the account",
           "3 recap Reels the next day",
-          "Repeat promoter? Ask about a monthly rate"
+          "Recurring events: ask about a monthly rate"
         ]
       },
       {
-        "name": "The Shine",
-        "for": "Local service businesses",
+        "name": "Light Work",
+        "for": "Lighter monthly content",
         "price": "$900/mo",
         "spec": "4 to 6 videos a month · 1 shoot, about 1 hour",
         "bullets": [
           "Captions on every post",
-          "Posting schedule handled",
+          "Posting schedule",
           "Monthly planning check-in"
         ]
       }
     ],
-    "retainerNote": "Retainers: 3-month minimum, then month to month. Billed monthly, in advance, on autopay.",
+    "retainerNote": "Monthly plans: 3-month minimum, then month to month. Billed monthly, in advance, on autopay.",
     "addons": {
-      "title": "Add to any of these",
+      "title": "Add-ons",
       "items": [
         { "name": "Extra vertical video", "price": "from $150" },
         { "name": "Event recap (3 clips)", "price": "from $450" },
         { "name": "Live event coverage", "price": "$125–150/hr, 2-hr min" },
         { "name": "Content audit or strategy session", "price": "$100/hr" },
-        { "name": "One-time page refresh", "price": "custom quoted" }
+        { "name": "One-time page refresh", "price": "custom quote" }
       ]
     },
     "premium": {
       "title": "Premium projects",
-      "desc": "Full-lighting photo shoots, menu and interior reshoots, cinematic brand films, and multi-camera event coverage, with a trusted contractor team. Custom quoted, 50% deposit to book."
+      "desc": "Full-lighting photo shoots, menu and interior reshoots, cinematic brand films, and multi-camera event coverage, with contractor crew. Custom quote, 50% deposit to book."
     }
   },
   "process": {
     "kicker": "How it works",
-    "title": "The same rhythm, every month",
+    "title": "How a month works",
     "steps": [
       {
         "num": "1",
         "title": "Plan",
-        "desc": "A 15-minute check-in by text or call on upcoming events, specials, and menu changes."
+        "desc": "15-minute check-in by text or call on upcoming events, specials, and menu changes."
       },
       {
         "num": "2",
         "title": "Shoot",
-        "desc": "One session, timed to a busy service or event night so the place looks full, because it is."
+        "desc": "One 1 to 2 hour session, scheduled on a busy service or event night."
       },
       {
         "num": "3",
         "title": "Collect",
-        "desc": "Staff send quick phone clips of specials, crowds, and behind-the-scenes moments all month, off a one-page shot list."
+        "desc": "Staff send phone clips during the month, using a one-page shot list."
       },
       {
         "num": "4",
         "title": "Edit & post",
-        "desc": "Everything gets batch-edited, captioned, and scheduled ahead, with last-minute promos added as they come up."
+        "desc": "Videos are edited, captioned, and scheduled ahead. Last-minute promos get added as needed."
       },
       {
         "num": "5",
         "title": "Report",
-        "desc": "A short note at month's end on what performed best, and what to do more of next month."
+        "desc": "End-of-month note on what performed best and what to do next month."
       }
     ]
   },
   "proof": {
-    "kicker": "Why Makayla",
-    "title": "The same skills that make videos explode",
-    "intro": "A career spent making short-form content perform at the highest level of media, now aimed at your feed.",
+    "kicker": "Track record",
+    "title": "Results from past work",
     "stats": [
       { "n": "39M", "l": "cross-platform views · 90 days" },
       { "n": "8.1M", "l": "Instagram reel plays" },
       { "n": "65.4%", "l": "avg video retention" },
       { "n": "Top 2%", "l": "producer across TEGNA" }
     ],
-    "awardsLine": "Regional Murrow Award · 2× Emmy nominated · #1 post volume across TEGNA. The same engine now points at your feed."
+    "awardsLine": "Regional Murrow Award · 2× Emmy nominated · #1 post volume across TEGNA"
   },
   "work": {
-    "kicker": "The attention engine",
-    "title": "Short-form, engineered to travel",
-    "intro": "Each of these is a real vertical video: hooked, packaged, and pushed until it exploded. Different subjects, same mechanics that make people stop, watch, and share.",
+    "kicker": "Past work",
+    "title": "Recent videos",
     "items": [
       {
         "n": "1.2M",
         "meta": "views · 286K engagements",
-        "title": "One clip to 1.2M views",
-        "desc": "A single vertical video, engineered hook-to-caption and pushed hard in the first hour.",
+        "title": "Facebook Reel",
+        "desc": "Single vertical video.",
         "href": "https://www.facebook.com/reel/2190984538106225/",
         "image": ""
       },
       {
         "n": "542K",
         "meta": "plays · 438K reach",
-        "title": "542K plays from one moment",
-        "desc": "Cut and packaged for instant clarity and emotional pull, the exact reason a viewer stops scrolling.",
+        "title": "Instagram Reel",
+        "desc": "Single vertical video.",
         "href": "https://www.instagram.com/reel/DW1dMcnlv1t/",
         "image": ""
       },
       {
         "n": "374K",
         "meta": "plays · 2.3K shares",
-        "title": "374K plays, same day",
-        "desc": "Tight hook, fast turnaround, proof the work can move at the speed of a trend and still land the reach.",
+        "title": "Instagram Reel",
+        "desc": "Posted same day.",
         "href": "https://www.instagram.com/reel/DV9FyXdiMNp/",
         "image": ""
       }
-    ],
-    "note": "The No Empty Chair method is the difference between a post that 200 people scroll past and one that fills next Friday night. Your spot gets hosted right here next."
+    ]
   },
   "founder": {
-    "kicker": "Who's behind it",
-    "name": "Hi, I'm Makayla.",
+    "kicker": "About",
+    "name": "Makayla Richards",
     "photo": "https://res.cloudinary.com/djrmz717j/image/upload/v1784690911/tiodzg4cpfanrxsg0gwu.jpg",
     "monogram": "M",
-    "badges": ["Emmy-nominated ×2", "Murrow Award winner", "Short-form video strategist", "Former bartender"],
+    "badges": ["Emmy-nominated ×2", "Murrow Award winner", "Vertical video producer", "Former bartender"],
     "paragraphs": [
-      "I'm Makayla Richards. I've spent my career building short-form content at the highest level of media, the same instincts that make a clip travel, now aimed at restaurants, bars, events, and the local businesses that make a city worth going out in.",
-      "I also used to bartend, so I've seen a packed Friday night from behind the bar: the energy a good crowd makes, and how much of that a quiet Instagram feed loses. That's the gap this closes.",
-      "No Empty Chair exists to keep your feed as alive as your room actually is: real nights, real people, posted without you having to be the one holding the phone."
+      "I'm a network-level vertical video producer: Regional Murrow Award winner and two-time Southeast Emmy nominee.",
+      "I also bartended, so I know how restaurants and bars actually run.",
+      "I take a limited number of monthly clients so every account gets real attention."
     ],
-    "ctaLabel": "Let's talk about your spot",
+    "ctaLabel": "Get a quote",
     "ctaHref": "#contact"
   },
   "objection": {
-    "kicker": "The honest answer",
+    "kicker": "Common question",
     "title": "“Can't I just use ChatGPT?”",
     "paragraphs": [
-      "AI is useful. It can write you a caption, a list of post ideas, a content calendar. What it can't do is film your place: a Friday-night crowd, your bartender, your actual food. That footage is what brings people in, and AI-made content tends to look fake, which defeats the point for a local business where looking real is the whole pitch.",
-      "The real problem was never ideas, it was time. ChatGPT hands you a list of things to post. Someone still has to shoot, edit, and post every single week, and most owners quit by week three.",
-      "Compare it to a hire, not to ChatGPT: an in-house social media hire runs about $5,500 to $8,500+ a month, all-in. A $1,500 retainer is the better deal, and it comes with someone who actually shows up."
-    ],
-    "oneLiner": "ChatGPT can tell you what to post. I make sure it actually gets posted, and that it looks like you."
+      "AI can write captions and post ideas. It can't film your place, your staff, or your food, and AI-made video tends to look fake.",
+      "The part that takes time is shooting, editing, and posting every week. That's what this covers.",
+      "An in-house social media hire costs about $5,500 to $8,500+ a month. On Repeat is $1,500."
+    ]
   },
   "faq": {
     "kicker": "Questions",
-    "title": "What people ask before they book",
-    "intro": "Have a question not on the list? Shoot a message to hello@noemptychair.co",
+    "title": "FAQ",
+    "intro": "Other questions: hello@noemptychair.co",
     "items": [
       {
-        "q": "What does No Empty Chair actually do?",
-        "a": "Monthly feed-native vertical video for Atlanta restaurants, bars, event organizers, and local service businesses: one shoot a month, staff phone clips edited in, everything captioned and scheduled, so the feed stays alive without the owner having to make it."
+        "q": "What does No Empty Chair do?",
+        "a": "Monthly vertical video for Atlanta restaurants, bars, event organizers, and local service businesses: a shoot each month, staff phone clips edited in, everything captioned and scheduled."
       },
       {
         "q": "How is this different from hiring someone in-house?",
-        "a": "An in-house social media hire runs about $5,500 to $8,500+ a month, all-in. The Growth retainer is $1,500, with no payroll, no onboarding, and someone who's spent a career making short-form video travel."
+        "a": "An in-house social media hire costs about $5,500 to $8,500+ a month, all-in. On Repeat is $1,500, with no payroll or onboarding."
       },
       {
         "q": "What's the minimum commitment?",
-        "a": "3 months on any retainer, then month to month. Billed monthly, in advance, on autopay. One-off services (a single video, an event recap, live coverage) don't require a retainer at all."
+        "a": "3 months on any monthly plan, then month to month. Billed monthly, in advance, on autopay. The Big Night and add-ons don't require a monthly plan."
       },
       {
         "q": "Do you only work with restaurants?",
-        "a": "No. Restaurants and bars are the core, but event organizers (pop-ups, markets, brunch parties, comedy and concert nights) and local service businesses like laundromats and barbershops all fit the same model."
+        "a": "No. Restaurants and bars, event organizers (pop-ups, markets, brunch parties, comedy and concert nights), and local service businesses like laundromats and barbershops."
       },
       {
-        "q": "What does live event coverage actually look like?",
-        "a": "Real-time Stories during the event, typically 10 to 15 frames, reposting guests who tag the account, no per-Story approval needed mid-event, then the same footage turned into recap Reels for the next day."
+        "q": "What does live event coverage include?",
+        "a": "Real-time Stories during the event, typically 10 to 15 frames, reposts of guests who tag the account, and recap Reels the next day. No per-Story approval during the event."
       },
       {
         "q": "Can you do bigger, more cinematic work?",
-        "a": "Yes, as a premium project: full-lighting photo shoots, menu and interior reshoots, cinematic brand films, multi-camera event coverage, with a trusted contractor team. Custom quoted, 50% deposit to book."
+        "a": "Yes, as a premium project: full-lighting photo shoots, menu and interior reshoots, cinematic brand films, multi-camera event coverage, with contractor crew. Custom quote, 50% deposit to book."
       },
       {
         "q": "What do you need from me to get started?",
-        "a": "Access to post to your account (or a collaborator invite), a heads-up on upcoming events and specials, and about an hour or two a month for the shoot itself. Staff can send phone clips the rest of the month off a simple shot list."
+        "a": "Posting access to your account (or a collaborator invite), a heads-up on upcoming events and specials, and 1 to 2 hours a month for the shoot. Staff send phone clips the rest of the month using a shot list."
       }
     ]
   },
   "contact": {
-    "kicker": "Ready?",
-    "title": "Let's keep your feed as full as your room.",
-    "sub": "Tell me about your spot and what you're looking for, retainer, a one-off, or a bigger project, and I'll follow up with a quote.",
+    "kicker": "Contact",
+    "title": "Get a quote",
+    "sub": "Tell me about your business and what you need. I'll reply with a quote.",
     "email": "hello@noemptychair.co",
     "ig": "https://instagram.com/noemptychair",
     "igLabel": "@noemptychair",
     "location": "Atlanta, GA",
-    "formHeading": "Get a quote",
     "formButton": "Send"
   },
   "footer": {
@@ -275,17 +259,17 @@
     "ig": "https://instagram.com/noemptychair"
   },
   "radar": {
-    "enabled": true,
-    "eyebrow": "Psst…",
+    "enabled": false,
+    "eyebrow": "",
     "headline": "Is your spot on the radar yet?",
-    "sub": "No Empty Chair is always scouting Atlanta restaurants, bars, and events worth showing up for. Drop your details and find out if it already has an eye on you.",
+    "sub": "",
     "businessLabel": "Business / event name",
     "instagramLabel": "Instagram handle",
     "contactLabel": "Best email or phone",
-    "button": "Check now",
-    "successHeadline": "Oh, we've noticed you.",
-    "successBody": "You're officially on the No Empty Chair radar. Keep an eye on your inbox, a reply is coming soon.",
+    "button": "Send",
+    "successHeadline": "Got it.",
+    "successBody": "I'll be in touch.",
     "delaySeconds": 8,
-    "reopenLabel": "On our radar?"
+    "reopenLabel": ""
   }
 }
