@@ -16,7 +16,7 @@
 [build.environment]
   NODE_VERSION = "20"
 
-# No SPA redirect: Astro emits real routes (/, /teardown/, /admin/, /demos/*).
+# No SPA redirect: Astro emits real routes (/, /admin/, /demos/*).
 # A catch-all /* -> /index.html would shadow those, so it is intentionally absent.
 
 # Baseline security headers. The CSP allows 'unsafe-inline' for scripts/styles
@@ -34,24 +34,30 @@
     Permissions-Policy = "geolocation=(), camera=(), microphone=(), payment=()"
     Content-Security-Policy = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://res.cloudinary.com https://www.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com"
 
-# Discovery is now one general intake form at /discovery — send old per-client links there.
+# The old beauty-studio funnel (Discovery/Teardown) is gone with the rebrand.
+# Send any old shared links to the new homepage instead of a dead page.
 [[redirects]]
-  from = "/discovery/lola"
-  to = "/discovery/"
+  from = "/discovery/*"
+  to = "/"
   status = 301
   force = true
 [[redirects]]
-  from = "/discovery/lola/*"
-  to = "/discovery/"
+  from = "/discovery"
+  to = "/"
   status = 301
   force = true
 [[redirects]]
-  from = "/discovery/beauty-body-butter"
-  to = "/discovery/"
+  from = "/teardown/*"
+  to = "/"
   status = 301
   force = true
 [[redirects]]
-  from = "/discovery/beauty-body-butter/*"
-  to = "/discovery/"
+  from = "/teardown"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/work"
+  to = "/"
   status = 301
   force = true
