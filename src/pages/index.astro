@@ -104,12 +104,12 @@ const year = new Date().getFullYear();
         <p>{c.services.intro}</p>
       </div>
       <div class="svc">
-        {c.services.retainers.map((p) => (
-          <div class={"card glass" + (p.featured ? " feat" : "")}>
-            {p.tag ? <span class="tag">{p.tag}</span> : null}
+        {c.services.offers.map((p) => (
+          <div class="card glass">
+            <div class="offer-for">{p.for}</div>
             <h3>{p.name}</h3>
             <div class="from">{p.price}</div>
-            <p class="seg-who">{p.videos} · {p.shoots}</p>
+            <p class="seg-who">{p.spec}</p>
             <ul>{p.bullets.map((b) => <li>{b}</li>)}</ul>
             <a class="btn" style="display:block;text-align:center" href={bookingHref(c.contact.email, p.name)}>Book {p.name}</a>
           </div>
@@ -118,10 +118,10 @@ const year = new Date().getFullYear();
       <div class="retainer-note"><b>{c.services.retainerNote}</b></div>
 
       <div class="sec-head" style="margin-top:50px">
-        <h2 style="font-size:28px">{c.services.oneOffs.title}</h2>
+        <h2 style="font-size:28px">{c.services.addons.title}</h2>
       </div>
       <div class="oneoffs">
-        {c.services.oneOffs.items.map((o) => (
+        {c.services.addons.items.map((o) => (
           <div class="oneoff glass">
             <span class="oneoff-name">{o.name}</span>
             <span class="oneoff-price">{o.price}</span>

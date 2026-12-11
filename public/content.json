@@ -67,58 +67,55 @@
   },
   "services": {
     "kicker": "Services & pricing",
-    "title": "Retainers do the heavy lifting",
-    "intro": "Every other service either feeds into a retainer or adds to one.",
-    "retainers": [
+    "title": "Built around who you are, not how much you spend",
+    "intro": "Three different jobs, three different shapes. Need more than yours includes? Add it on, there's no bigger tier to upsell you into.",
+    "offers": [
       {
-        "name": "Starter",
+        "name": "The Regular",
+        "for": "Restaurants & bars",
+        "price": "$1,500/mo",
+        "spec": "8 to 10 videos a month · 1 shoot, about 2 hours",
+        "bullets": [
+          "Captions on every post, posting schedule handled",
+          "Staff phone clips, edited",
+          "Specials, deals, event promos, launch content for openings",
+          "New menus & big nights covered",
+          "Monthly performance report"
+        ]
+      },
+      {
+        "name": "The Sellout",
+        "for": "Event organizers",
+        "price": "from $600/event",
+        "spec": "Live coverage + next-day recap",
+        "bullets": [
+          "Real-time Stories during the event, 10 to 15 frames",
+          "Reposts of guests who tag the account",
+          "3 recap Reels the next day",
+          "Repeat promoter? Ask about a monthly rate"
+        ]
+      },
+      {
+        "name": "The Shine",
+        "for": "Local service businesses",
         "price": "$900/mo",
-        "videos": "4 to 6 videos a month",
-        "shoots": "1 shoot, about 1 hour",
-        "featured": false,
+        "spec": "4 to 6 videos a month · 1 shoot, about 1 hour",
         "bullets": [
           "Captions on every post",
           "Posting schedule handled",
           "Monthly planning check-in"
         ]
-      },
-      {
-        "name": "Growth",
-        "price": "$1,500/mo",
-        "videos": "8 to 10 videos a month",
-        "shoots": "1 shoot, about 2 hours",
-        "featured": true,
-        "tag": "Most popular",
-        "bullets": [
-          "Everything in Starter",
-          "Staff phone clips, edited",
-          "Specials, deals & event promos",
-          "Monthly performance report"
-        ]
-      },
-      {
-        "name": "Full House",
-        "price": "$2,500/mo",
-        "videos": "12 to 15 videos a month",
-        "shoots": "Up to 2 shoots",
-        "featured": false,
-        "bullets": [
-          "Everything in Growth",
-          "Launch content for openings",
-          "New menus & big nights covered",
-          "Monthly strategy call"
-        ]
       }
     ],
-    "retainerNote": "3-month minimum on any retainer, then month to month. Billed monthly, in advance, on autopay.",
-    "oneOffs": {
-      "title": "One-off services",
+    "retainerNote": "Retainers: 3-month minimum, then month to month. Billed monthly, in advance, on autopay.",
+    "addons": {
+      "title": "Add to any of these",
       "items": [
-        { "name": "Single vertical video", "price": "from $150" },
+        { "name": "Extra vertical video", "price": "from $150" },
         { "name": "Event recap (3 clips)", "price": "from $450" },
         { "name": "Live event coverage", "price": "$125–150/hr, 2-hr min" },
-        { "name": "Live coverage + recap", "price": "from $550–650" },
-        { "name": "Content audit or strategy session", "price": "$100/hr" }
+        { "name": "Content audit or strategy session", "price": "$100/hr" },
+        { "name": "One-time page refresh", "price": "custom quoted" }
       ]
     },
     "premium": {
