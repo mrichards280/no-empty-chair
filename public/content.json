@@ -5,7 +5,7 @@
     "studioLine": "Social Content Studio · Atlanta"
   },
   "hero": {
-    "title": "Social content for Atlanta spots.",
+    "title": "Social content for Atlanta spots and events",
     "photo": "https://res.cloudinary.com/djrmz717j/image/upload/f_auto,q_auto,w_2000/no-empty-chair/site/hero-red-carpet.jpg",
     "photoMobile": "https://res.cloudinary.com/djrmz717j/image/upload/f_auto,q_auto,c_fill,ar_3:4,g_xy_center,x_1650,y_800,w_900/no-empty-chair/site/hero-red-carpet.jpg",
     "photoAlt": "Makayla Richards filming an interview on her phone at an Atlanta Film Society red carpet",
@@ -14,51 +14,60 @@
         "src": "/hero/afs-filming.jpg",
         "alt": "Makayla Richards filming an interview on her phone at an Atlanta Film Society red carpet",
         "pos": "70% 40%",
-        "posMobile": "72% 35%"
+        "posMobile": "72% 35%",
+        "caption": "Atlanta Film Society red carpet"
       },
       {
         "src": "/hero/mlb-mascot.jpg",
         "alt": "Rangers mascot strutting the MLB All-Star red carpet past cheering fans",
         "pos": "50% 45%",
-        "posMobile": "50% 40%"
+        "posMobile": "50% 40%",
+        "caption": "MLB All-Star red carpet"
       },
       {
         "src": "/hero/market-vendors.jpg",
         "alt": "Two vendors posing in their clothing booth at a pop-up market",
         "pos": "55% 40%",
-        "posMobile": "52% 35%"
+        "posMobile": "52% 35%",
+        "caption": "Pop-up market"
       },
       {
         "src": "/hero/afs-arrival.jpg",
         "alt": "A couple posing on the Atlanta Film Society step-and-repeat",
         "pos": "40% 40%",
-        "posMobile": "30% 35%"
+        "posMobile": "30% 35%",
+        "caption": "Atlanta Film Society red carpet"
       },
       {
         "src": "/hero/mlb-pressline.jpg",
         "alt": "Press line with microphones and cameras at the MLB All-Star red carpet",
         "pos": "55% 45%",
-        "posMobile": "60% 40%"
+        "posMobile": "60% 40%",
+        "caption": "MLB All-Star press line"
       },
       {
         "src": "/hero/mood-fabrics.jpg",
         "alt": "Model in a striped dress posing beside fabric walls at a Mood Fabrics event",
         "pos": "65% 45%",
-        "posMobile": "88% 40%"
+        "posMobile": "88% 40%",
+        "caption": "Mood Fabrics, Shops at Buckhead"
       },
       {
         "src": "/hero/market-cupcakes.jpg",
         "alt": "Boxes of apple-shaped pastries at a pop-up market",
         "pos": "45% 50%",
-        "posMobile": "40% 50%"
+        "posMobile": "40% 50%",
+        "caption": "Pop-up market"
       },
       {
         "src": "/hero/braves-mural.jpg",
         "alt": "Blooper mural at the Braves clubhouse",
         "pos": "45% 40%",
-        "posMobile": "42% 35%"
+        "posMobile": "42% 35%",
+        "caption": "Braves clubhouse"
       }
-    ]
+    ],
+    "wordmark": "No Empty Chair"
   },
   "strip": {
     "text": "Your place is already worth showing up for. Let's make the ",

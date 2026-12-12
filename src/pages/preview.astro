@@ -33,26 +33,40 @@ const year = new Date().getFullYear();
 
   <main id="main">
   {/* HERO */}
-  <header class={c.hero.photo || c.hero.slides?.length ? "hero hero-photo" : "hero"}>
-    {c.hero.slides?.length ? (
+  {c.hero.slides?.length ? (
+  <header class="hero hero-frame">
+    <div class="hero-card">
       <div class="hero-bg hero-slides" data-hero-slides>
         {c.hero.slides.map((sl, i) => (
-          <img src={sl.src} alt={sl.alt || ""} class={i === 0 ? "is-on" : undefined}
+          <img src={sl.src} alt={sl.alt || ""} class={i === 0 ? "is-on" : undefined} data-caption={sl.caption || ""}
             style={`--pos:${sl.pos || "50% 40%"};--pos-m:${sl.posMobile || sl.pos || "50% 35%"}`}
             fetchpriority={i === 0 ? "high" : undefined} decoding="async" />
         ))}
       </div>
-    ) : c.hero.photo ? (
+      <div class="hero-type">
+        <div class="chairmark"><ChairMark size={58} stroke="#fbf3ee" orb="#e6b8c6" /></div>
+        <h1>
+          <span class="hero-word">{(() => { const w = (c.hero.wordmark || `${c.brand.name} ${c.brand.nameAccent}`).split(" "); return <>{w.slice(0, -1).join(" ")}<br />{w.at(-1)}</>; })()}</span>
+          <span class="hero-tag">{c.hero.title.split(" ").map((w) => <span>{w}</span>)}</span>
+        </h1>
+      </div>
+      {c.hero.slides[0].caption ? <p class="hero-cap" data-hero-cap>{c.hero.slides[0].caption}</p> : null}
+    </div>
+  </header>
+  ) : (
+  <header class={c.hero.photo ? "hero hero-photo" : "hero"}>
+    {c.hero.photo ? (
       <picture class="hero-bg">
         {c.hero.photoMobile ? <source media="(max-width: 760px)" srcset={c.hero.photoMobile} /> : null}
         <img src={c.hero.photo} alt={c.hero.photoAlt || ""} fetchpriority="high" decoding="async" />
       </picture>
     ) : null}
     <div class="wrap">
-      <div class="chairmark">{c.hero.photo || c.hero.slides?.length ? <ChairMark size={84} stroke="#fbf3ee" orb="#e6b8c6" /> : <ChairMark size={84} />}</div>
+      <div class="chairmark">{c.hero.photo ? <ChairMark size={84} stroke="#fbf3ee" orb="#e6b8c6" /> : <ChairMark size={84} />}</div>
       <h1>{c.hero.title}</h1>
     </div>
   </header>
+  )}
 
   <div class="strip">{c.strip.text}<b>{c.strip.bold}</b>{c.strip.tail}</div>
 
@@ -332,6 +346,8 @@ const year = new Date().getFullYear();
       imgs[i].classList.remove("is-on");
       i = (i + 1) % imgs.length;
       imgs[i].classList.add("is-on");
+      var cap = document.querySelector("[data-hero-cap]");
+      if (cap && imgs[i].dataset.caption) cap.textContent = imgs[i].dataset.caption;
     }, 3000);
   })();
 </script>

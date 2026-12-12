@@ -363,6 +363,26 @@ html.intro-done .hero .actions { animation: none; }
   .hero-photo .wrap { padding-bottom: 48px; }
 }
 
+
+/* framed hero: photo in a rounded inset card, display type on top */
+.hero-frame { padding: 16px clamp(12px, 2vw, 24px) 0; }
+.hero-card { position: relative; overflow: hidden; border-radius: 28px; height: min(82vh, 760px); min-height: 520px; background: #2a2230; display: flex; align-items: center; justify-content: center; }
+.hero-card .hero-bg, .hero-card .hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-card::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 70% 55% at 50% 50%, rgba(26, 18, 30, 0.42) 0%, rgba(26, 18, 30, 0.12) 70%, rgba(26, 18, 30, 0) 100%), linear-gradient(180deg, rgba(26, 18, 30, 0.18) 0%, rgba(26, 18, 30, 0) 30%, rgba(26, 18, 30, 0) 70%, rgba(26, 18, 30, 0.35) 100%); }
+.hero-type { position: relative; z-index: 1; text-align: center; color: #fbf3ee; padding: 0 20px; }
+.hero-type .chairmark { margin-bottom: 20px; }
+.hero-type h1 { margin: 0; color: #fbf3ee; display: inline-flex; flex-direction: column; align-items: stretch; }
+.hero-word { font-family: "Cinzel", serif; font-weight: 600; text-transform: uppercase; font-size: clamp(46px, 8.4vw, 124px); line-height: 0.92; letter-spacing: 0.01em; text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35); }
+.hero-tag { display: flex; justify-content: space-between; gap: 10px; margin-top: 18px; font-family: "Inter", sans-serif; font-weight: 500; font-size: clamp(11px, 1.05vw, 14px); letter-spacing: 0.2em; text-transform: uppercase; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45); }
+.hero-cap { position: absolute; z-index: 1; left: 20px; bottom: 20px; margin: 0; padding: 9px 16px; border-radius: 999px; background: rgba(251, 243, 238, 0.92); color: var(--plum); font-size: 13px; font-weight: 500; }
+@media (max-width: 760px) {
+  .hero-card { height: 78vh; min-height: 480px; border-radius: 22px; }
+  .hero-word { font-size: clamp(40px, 12.5vw, 64px); }
+  .hero-tag { letter-spacing: 0.16em; gap: 6px; flex-wrap: wrap; justify-content: center; column-gap: 10px; }
+  .hero-cap { left: 14px; bottom: 14px; font-size: 12px; }
+}
+
 /* past-work clips */
 .clips-title { font-size: 22px; text-align: center; margin: 56px 0 20px; }
 .clips { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
