@@ -137,7 +137,7 @@
     "note": "We don't create broadcast or television ads, use stock footage, or use AI-generated photos, video or voiceovers."
   },
   "segments": {
-    "kicker": "Who it's for",
+    "kicker": "",
     "title": "Who's No Empty Chair for?",
     "intro": "Anyone who wants customers, including restaurants, bars, event venues and other local businesses.",
     "items": [
@@ -161,7 +161,7 @@
     "offers": [
       {
         "name": "Big Nights",
-        "for": "One event",
+        "for": "",
         "price": "from $600/event",
         "priceNote": "Price increases based on event logistics.",
         "spec": "Live coverage with next-day recap content",
@@ -174,7 +174,7 @@
       },
       {
         "name": "Viral Launch",
-        "for": "One launch",
+        "for": "",
         "price": "$500/event",
         "spec": "Unveiling a new menu, hosting a special dance night or running a monthly promotion. This is for you.",
         "bullets": [

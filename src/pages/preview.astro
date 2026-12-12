@@ -88,7 +88,7 @@ const year = new Date().getFullYear();
   <section id="why" class="feed">
     <div class="wrap">
       <article class="post">
-        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Services</small></span></header>
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b></span></header>
         <div class="post-body">
       <div class="sec-head">
         {c.whatItIs.kicker ? <div class="kicker">{c.whatItIs.kicker}</div> : null}
@@ -109,10 +109,10 @@ const year = new Date().getFullYear();
   <section id="segments" class="feed">
     <div class="wrap">
       <article class="post">
-        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Who it's for</small></span></header>
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b></span></header>
         <div class="post-body">
       <div class="sec-head">
-        <div class="kicker">{c.segments.kicker}</div>
+        {c.segments.kicker ? <div class="kicker">{c.segments.kicker}</div> : null}
         <h2>{c.segments.title}</h2>
         {c.segments.intro ? <p>{c.segments.intro}</p> : null}
       </div>
@@ -134,7 +134,7 @@ const year = new Date().getFullYear();
   <section id="services" class="feed">
     <div class="wrap">
       <article class="post">
-        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Pricing</small></span></header>
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b></span></header>
         <div class="post-body">
       <div class="sec-head">
         <div class="kicker">{c.services.kicker}</div>
@@ -164,7 +164,7 @@ const year = new Date().getFullYear();
         ) : null}
         {c.services.offers.map((p) => (
           <div class="card glass">
-            <div class="offer-for">{p.for}</div>
+            {p.for ? <div class="offer-for">{p.for}</div> : null}
             <h3>{p.name}</h3>
             <div class="from">{p.price}</div>
             {p.priceNote ? <p class="price-note">{p.priceNote}</p> : null}
@@ -202,7 +202,7 @@ const year = new Date().getFullYear();
   <section id="proof" class="feed">
     <div class="wrap">
       <article class="post">
-        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Work</small></span></header>
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b></span></header>
         <div class="post-body">
       <div class="sec-head">
         <div class="kicker">{c.proof.kicker}</div>
@@ -279,7 +279,7 @@ const year = new Date().getFullYear();
   <section id="about" class="feed founder">
     <div class="wrap">
       <article class="post">
-        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>About</small></span></header>
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b></span></header>
         <div class="post-body">
       <div class="portrait">
         {c.founder.photo ? <img src={c.founder.photo} alt={c.founder.name} /> : <div class="mono">{c.founder.monogram}</div>}
@@ -302,7 +302,7 @@ const year = new Date().getFullYear();
   <section id="process" class="feed">
     <div class="wrap">
       <article class="post">
-        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>How it works</small></span></header>
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b></span></header>
         <div class="post-body">
       <div class="sec-head">
         <div class="kicker">{c.process.kicker}</div>
@@ -327,7 +327,7 @@ const year = new Date().getFullYear();
     <section id="objection" class="feed">
       <div class="wrap">
       <article class="post">
-        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Why not AI?</small></span></header>
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b></span></header>
         <div class="post-body">
         <div class="sec-head">
           <div class="kicker">{c.objection.kicker}</div>
@@ -348,7 +348,7 @@ const year = new Date().getFullYear();
     <section id="faq" class="feed">
       <div class="wrap">
       <article class="post">
-        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>FAQ</small></span></header>
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b></span></header>
         <div class="post-body">
         <div class="sec-head">
           <div class="kicker">{c.faq.kicker}</div>
