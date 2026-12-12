@@ -4,9 +4,9 @@ import "../styles/index.css";
 import content from "../../public/content.json";
 
 const {
-  title = "Salon Branding, Websites & Reels | No Empty Chair · Atlanta",
-  description = "Atlanta brand & content studio for beauty and wellness pros — premium branding, booking-ready websites, and short-form content that keep your chair full.",
-  ogDescription = "An Atlanta brand and content studio that keeps talented salons fully booked — premium branding, booking-ready websites, and short-form content.",
+  title = "No Empty Chair | Social Content for Atlanta Spots and Events",
+  description = "Social content for Atlanta restaurants, bars, event venues and local businesses: in-person shoots, reels, captions, posting and monthly reports.",
+  ogDescription = "Social content for Atlanta restaurants, bars, event venues and local businesses.",
   canonical = "https://noemptychair.co/",
   image = "https://noemptychair.co/og-image.png",
   noindex = false,
@@ -18,16 +18,12 @@ const businessNode = {
   "@type": "ProfessionalService",
   "@id": "https://noemptychair.co/#business",
   name: "No Empty Chair",
-  alternateName: "No Empty Chair Brand & Content Studio",
   description:
-    "Atlanta brand and content studio that keeps talented beauty and wellness pros — stylists, braiders, barbers, nail techs, estheticians, spa and massage — fully booked through premium branding, booking-ready websites, online shops, and short-form video content.",
+    "Social content for Atlanta restaurants, bars, food halls, event venues and organizers, and local service businesses: in-person shoots, reels, flyers and carousels, captions, scheduled posting, and monthly performance reports.",
   url: "https://noemptychair.co/",
   email: "hello@noemptychair.co",
-  priceRange: "$100–$5,500+",
-  areaServed: [
-    { "@type": "City", name: "Atlanta" },
-    { "@type": "Country", name: "United States" },
-  ],
+  priceRange: "$500–$1,500/mo",
+  areaServed: [{ "@type": "City", name: "Atlanta" }],
   address: {
     "@type": "PostalAddress",
     addressLocality: "Atlanta",
@@ -37,22 +33,20 @@ const businessNode = {
   sameAs: ["https://instagram.com/noemptychair"],
   founder: { "@id": "https://noemptychair.co/#makayla" },
   knowsAbout: [
-    "Salon branding",
-    "Salon website design",
-    "Nail, spa, and wellness studio branding",
-    "Short-form video content",
-    "Instagram marketing for salons",
-    "Local SEO for salons",
-    "E-commerce and online shop setup for salons",
+    "Social media content for restaurants and bars",
+    "Event coverage and recap reels",
+    "Short-form vertical video",
+    "Instagram reels and carousels",
+    "Social media scheduling and reporting",
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "Packages",
+    name: "Services and prices",
     itemListElement: [
-      { "@type": "Offer", name: "The Refresh — salon brand polish + one-page booking-ready website", price: "1500", priceCurrency: "USD" },
-      { "@type": "Offer", name: "The Signature — full salon website, brand identity, Instagram kit + promo reel", price: "3000", priceCurrency: "USD" },
-      { "@type": "Offer", name: "The Statement — full rebrand, content shoot direction + 30 days of content", price: "5500", priceCurrency: "USD" },
-      { "@type": "Offer", name: "$200 Teardown — video breakdown of your highest-impact fixes (starts every project)", price: "200", priceCurrency: "USD" },
+      { "@type": "Offer", name: "On Repeat — monthly content: on-location shoot, 10 reels, captions and posting, flyers and campaigns, monthly report", price: "1500", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Light Work — monthly content: on-location shoot, 6 reels, captions and posting, monthly report", price: "900", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Big Nights — live event coverage with next-day recap reels (from)", price: "600", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Viral Launch — launch campaign with social content and a press release", price: "500", priceCurrency: "USD" },
     ],
   },
 };
@@ -61,7 +55,7 @@ const personNode = {
   "@type": "Person",
   "@id": "https://noemptychair.co/#makayla",
   name: "Makayla Richards",
-  jobTitle: "Founder & Content Strategist",
+  jobTitle: "Founder",
   worksFor: { "@id": "https://noemptychair.co/#business" },
   description:
     "Founder of No Empty Chair. Award-winning short-form video strategist — 2× Emmy-nominated, Regional Murrow Award winner, and a top 2% producer across TEGNA.",
@@ -139,10 +133,10 @@ const jsonLd = {
     <meta property="og:image" content={image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="No Empty Chair — salon branding, websites and reels. Atlanta." />
+    <meta property="og:image:alt" content="No Empty Chair — social content for Atlanta spots and events." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content="An Atlanta brand and content studio that keeps talented salons fully booked." />
+    <meta name="twitter:description" content={ogDescription} />
     <meta name="twitter:image" content={image} />
 
     <!-- Warm up the Cloudinary connection early so demo-card images paint faster (helps LCP/FCP). -->

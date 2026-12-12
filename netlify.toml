@@ -61,3 +61,15 @@
   to = "/"
   status = 301
   force = true
+
+# The new site was staged at /preview; it now lives at the root.
+[[redirects]]
+  from = "/preview"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/preview/*"
+  to = "/"
+  status = 301
+  force = true
