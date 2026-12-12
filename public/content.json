@@ -295,6 +295,30 @@
         "desc": "Guest arrivals",
         "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-mow-gala-2.mp4",
         "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mow-gala-2.jpg"
+      },
+      {
+        "title": "Atlanta Film Society red carpet",
+        "desc": "Arrivals",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-afs-arrivals.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-afs-arrivals.jpg"
+      },
+      {
+        "title": "MLB All-Star red carpet",
+        "desc": "Mascot walk",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-allstar-mascot.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-allstar-mascot.jpg"
+      },
+      {
+        "title": "Mood Fabrics fashion show",
+        "desc": "Shops at Buckhead",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-mood-runway.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mood-runway.jpg"
+      },
+      {
+        "title": "Charity event with Marlo Hampton",
+        "desc": "Vendor booths",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-charity-booths.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-charity-booths.jpg"
       }
     ]
   },
