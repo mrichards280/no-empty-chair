@@ -79,18 +79,13 @@ const year = new Date().getFullYear();
       <div class="sec-head">
         <div class="kicker">{c.whatItIs.kicker}</div>
         <h2>{c.whatItIs.title}</h2>
-        <p>{c.whatItIs.intro}</p>
+        {c.whatItIs.intro ? <p>{c.whatItIs.intro}</p> : null}
       </div>
-      <div class="split">
-        <div class="col now">
-          <h3>{c.whatItIs.nowTitle}</h3>
-          <ul>{c.whatItIs.now.map((x) => <li>{x}</li>)}</ul>
-        </div>
-        <div class="col after glass">
-          <h3>{c.whatItIs.afterTitle}</h3>
-          <ul>{c.whatItIs.after.map((x) => <li>{x}</li>)}</ul>
-        </div>
+      <div class="included glass">
+        <h3>{c.whatItIs.includedTitle}</h3>
+        <ul>{c.whatItIs.included.map((x) => <li>{x}</li>)}</ul>
       </div>
+      {c.whatItIs.note ? <p class="included-note">{c.whatItIs.note}</p> : null}
     </div>
   </section>
 
@@ -123,13 +118,35 @@ const year = new Date().getFullYear();
         {c.services.intro ? <p>{c.services.intro}</p> : null}
       </div>
       <div class="svc">
+        {c.services.monthly?.length ? (
+          <div class="card glass plan-tabs" data-plan-tabs>
+            <div class="offer-for">{c.services.monthlyLabel}</div>
+            <div class="plan-switch" role="tablist" aria-label={c.services.monthlyLabel}>
+              {c.services.monthly.map((m, i) => (
+                <button type="button" role="tab" id={`plan-tab-${i}`} aria-controls={`plan-panel-${i}`} aria-selected={i === 0 ? "true" : "false"} tabindex={i === 0 ? "0" : "-1"}>{m.name}</button>
+              ))}
+            </div>
+            {c.services.monthly.map((m, i) => (
+              <div class="plan-panel" role="tabpanel" id={`plan-panel-${i}`} aria-labelledby={`plan-tab-${i}`} hidden={i !== 0}>
+                <h3>{m.name}</h3>
+                <div class="from">{m.price}</div>
+                <p class="seg-who">{m.desc}</p>
+                {m.includesLabel ? <p class="plan-inc">{m.includesLabel}</p> : null}
+                <ul>{m.bullets.map((b) => <li>{b}</li>)}</ul>
+                <a class="btn" style="display:block;text-align:center" href={bookingHref(c.contact.email, m.name)}>Book {m.name}</a>
+              </div>
+            ))}
+          </div>
+        ) : null}
         {c.services.offers.map((p) => (
           <div class="card glass">
             <div class="offer-for">{p.for}</div>
             <h3>{p.name}</h3>
             <div class="from">{p.price}</div>
+            {p.priceNote ? <p class="price-note">{p.priceNote}</p> : null}
             <p class="seg-who">{p.spec}</p>
             <ul>{p.bullets.map((b) => <li>{b}</li>)}</ul>
+            {p.footnote ? <p class="price-note">{p.footnote}</p> : null}
             <a class="btn" style="display:block;text-align:center" href={bookingHref(c.contact.email, p.name)}>Book {p.name}</a>
           </div>
         ))}
@@ -173,6 +190,8 @@ const year = new Date().getFullYear();
       </div>
       <p class="proof-note">{c.proof.awardsLine}</p>
 
+      {c.work.showRecent !== false && c.work.items?.length ? (
+        <>
       <div class="sec-head" style="margin-top:64px">
         <div class="kicker">{c.work.kicker}</div>
         <h2>{c.work.title}</h2>
@@ -191,6 +210,8 @@ const year = new Date().getFullYear();
         ))}
       </div>
       {c.work.note ? <p class="proof-note">{c.work.note}</p> : null}
+        </>
+      ) : null}
 
       {c.work.clips && c.work.clips.length ? (
         <>
@@ -333,6 +354,30 @@ const year = new Date().getFullYear();
     so crawlers read them). This script toggles open/closed and persists the
     open set to localStorage["nec-faq-open"], reproducing the old React behavior
     with almost no JS. */}
+<script is:inline>
+  // Monthly plan tabs (On Repeat / Light Work): click or arrow keys switch panels.
+  (function () {
+    var box = document.querySelector("[data-plan-tabs]");
+    if (!box) return;
+    var tabs = box.querySelectorAll('[role="tab"]');
+    function pick(i) {
+      tabs.forEach(function (t, j) {
+        var on = i === j;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { pick(i); });
+      t.addEventListener("keydown", function (e) {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        var n = (i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length;
+        pick(n); tabs[n].focus();
+      });
+    });
+  })();
+</script>
 <script is:inline>
   // Hero slideshow: one photo every 3 seconds. Holds on the first photo for reduced motion.
   (function () {

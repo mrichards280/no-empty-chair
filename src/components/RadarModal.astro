@@ -24,8 +24,8 @@ const delay = Number(radar.delaySeconds) > 0 ? Number(radar.delaySeconds) : 8;
           <p class="radar-sub">{radar.sub}</p>
           <form class="radar-form" name="leads" data-radar-form>
             <input class="radar-hp" aria-hidden="true" type="text" name="bot-field" tabindex="-1" autocomplete="off" />
-            <label class="visually-hidden" for="nec-radar-business">{radar.businessLabel || "Salon / business name"}</label>
-            <input id="nec-radar-business" required type="text" name="business" placeholder={radar.businessLabel || "Salon / business name"} />
+            <label class="visually-hidden" for="nec-radar-business">{radar.businessLabel || "Business name"}</label>
+            <input id="nec-radar-business" required type="text" name="business" placeholder={radar.businessLabel || "Business name"} />
             <label class="visually-hidden" for="nec-radar-instagram">{radar.instagramLabel || "Instagram handle"}</label>
             <input id="nec-radar-instagram" type="text" name="instagram" placeholder={radar.instagramLabel || "Instagram handle"} />
             <label class="visually-hidden" for="nec-radar-contact">{radar.contactLabel || "Best email or phone"}</label>

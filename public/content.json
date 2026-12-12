@@ -47,10 +47,10 @@
       },
       {
         "src": "/hero/mood-fabrics.jpg",
-        "alt": "Model in a striped dress posing beside fabric walls at a Mood Fabrics event",
+        "alt": "Model in a striped dress posing beside fabric walls at the Mood Fabrics store opening",
         "pos": "65% 45%",
         "posMobile": "88% 40%",
-        "caption": "Mood Fabrics, Shops at Buckhead"
+        "caption": "Mood Fabrics store opening, Shops at Buckhead"
       },
       {
         "src": "/hero/market-cupcakes.jpg",
@@ -75,88 +75,66 @@
     "tail": " prove it."
   },
   "whatItIs": {
-    "kicker": "What it is",
-    "title": "Vertical video of your place and people",
-    "intro": "Not ads or commercials. Cinematic shoots are available as a premium project.",
-    "nowTitle": "Not included",
-    "now": [
-      "Ads or commercials",
-      "Stock footage",
-      "AI-generated video",
-      "Scripted actors"
-    ],
-    "afterTitle": "Included",
-    "after": [
-      "Shooting at your location",
-      "Editing and captions",
+    "kicker": "Packages and services",
+    "title": "Catching you up on content so you're alive online",
+    "includedTitle": "Included",
+    "included": [
+      "In-person shoot at your location, gathering fresh content",
+      "Social content editing, including reels, general posts, flyers and carousels",
+      "Captions and descriptions for social media",
       "Scheduling and posting",
-      "Staff phone clips, edited in",
-      "A monthly report on what performed"
-    ]
+      "A monthly report with in-depth analytics on what performed"
+    ],
+    "note": "We don't create broadcast or television ads, use stock footage, or use AI-generated photos, video or voiceovers."
   },
   "segments": {
     "kicker": "Who it's for",
-    "title": "Restaurants, bars, events, and local businesses",
+    "title": "Who's No Empty Chair for?",
+    "intro": "Anyone who wants customers, including restaurants, bars, event venues and other local businesses.",
     "items": [
       {
-        "name": "Restaurants & bars",
-        "who": "New openings and existing spots with quiet feeds",
-        "usually": "Usually On Repeat, plus The Big Night for launches"
+        "name": "Restaurants, bars and food halls",
+        "who": "New openings, weekly specials that need advertising, offerings to keep current on social, and repeat and new customers to connect with."
       },
       {
-        "name": "Event organizers",
-        "who": "Promoters, pop-ups, markets, brunch parties, concert and comedy nights",
-        "usually": "Usually The Big Night per event"
+        "name": "Event venues and organizers",
+        "who": "A social campaign built from content you already have, or new content to promote the event. Pop-up markets, concerts, comedy nights, even your birthday party."
       },
       {
         "name": "Local service businesses",
-        "who": "Laundromats, barbershops, car washes, and similar",
-        "usually": "Usually Light Work"
+        "who": "Salons, laundromats, barbershops, car washes and similar businesses looking to refresh their page or start connecting with the community, with new content."
       }
     ]
   },
   "services": {
     "kicker": "Services & pricing",
-    "title": "What it costs",
+    "title": "Available services and prices",
     "offers": [
       {
-        "name": "On Repeat",
-        "for": "Ongoing monthly content",
-        "price": "$1,500/mo",
-        "spec": "8 to 10 videos a month · 1 shoot, about 2 hours",
-        "bullets": [
-          "Captions and posting schedule",
-          "Staff phone clips, edited",
-          "Specials, deals, event promos, launch content",
-          "New menus and big nights covered",
-          "Monthly performance report"
-        ]
-      },
-      {
-        "name": "The Big Night",
+        "name": "Big Nights",
         "for": "One event",
         "price": "from $600/event",
-        "spec": "Live coverage + next-day recap",
+        "priceNote": "Price increases based on event logistics.",
+        "spec": "Live coverage with next-day recap content",
         "bullets": [
-          "Real-time Stories during the event, 10 to 15 frames",
+          "Real-time stories, posts and reels during the event, 15 to 20 frames",
           "Reposts of guests who tag the account",
-          "3 recap Reels the next day",
-          "Recurring events: ask about a monthly rate"
-        ]
+          "3 recap reels from the event the next day"
+        ],
+        "footnote": "Recurring events: ask about a monthly rate."
       },
       {
-        "name": "Light Work",
-        "for": "Lighter monthly content",
-        "price": "$900/mo",
-        "spec": "4 to 6 videos a month · 1 shoot, about 1 hour",
+        "name": "Viral Launch",
+        "for": "One launch",
+        "price": "$500/event",
+        "spec": "Unveiling a new menu, hosting a special dance night or running a monthly promotion. This is for you.",
         "bullets": [
-          "Captions on every post",
-          "Posting schedule",
-          "Monthly planning check-in"
+          "Social posts, reels and flyer-style campaigns for specials, deals, event promos, launches and more",
+          "A press release with photos to send to local media, influencers and the community"
         ]
       }
     ],
-    "retainerNote": "Monthly plans: 3-month minimum, then month to month. Billed monthly, in advance, on autopay.",
+    "retainerNote": "Monthly plans: 2-month minimum, then month to month. Billed monthly, in advance, on autopay.",
     "addons": {
       "title": "Add-ons",
       "items": [
@@ -184,27 +162,56 @@
     },
     "premium": {
       "title": "Premium projects",
-      "desc": "Full-lighting photo shoots, menu and interior reshoots, cinematic brand films, and multi-camera event coverage, with contractor crew. Custom quote, 50% deposit to book."
-    }
+      "desc": "Full-lighting photo shoots, menu and interior reshoots, cinematic brand films, and multi-camera event coverage, with a contractor crew available on request. Custom quote, 50% deposit to book."
+    },
+    "monthlyLabel": "Monthly plans",
+    "monthly": [
+      {
+        "name": "On Repeat",
+        "price": "$1,500/mo",
+        "desc": "For people who want a consistent flow of content on social.",
+        "includesLabel": "Includes, every month:",
+        "bullets": [
+          "Content shoot on location",
+          "10 social reels a month",
+          "Social captions and scheduled posting",
+          "Editing of previously captured content",
+          "Social flyers and campaigns for specials, deals, event promos and launches",
+          "Detailed monthly performance report"
+        ]
+      },
+      {
+        "name": "Light Work",
+        "price": "$900/mo",
+        "desc": "For people who want to keep up with their social accounts.",
+        "includesLabel": "Includes, every month:",
+        "bullets": [
+          "Content shoot on location",
+          "6 social reels a month",
+          "Social captions and scheduled posting",
+          "Detailed monthly performance report"
+        ]
+      }
+    ]
   },
   "process": {
     "kicker": "How it works",
-    "title": "How a month works",
+    "title": "How a month works with N.E.C.",
     "steps": [
       {
         "num": "1",
-        "title": "Plan",
-        "desc": "15-minute check-in by text or call on upcoming events, specials, and menu changes."
+        "title": "Strategic planning",
+        "desc": "A 30-minute check-in call to get aligned on content, pick a shoot date, and go over any specifics."
       },
       {
         "num": "2",
-        "title": "Shoot",
-        "desc": "One 1 to 2 hour session, scheduled on a busy service or event night."
+        "title": "In-person shoot",
+        "desc": "One 1- to 2-hour session, scheduled on a busy service or event night."
       },
       {
         "num": "3",
-        "title": "Collect",
-        "desc": "Staff send phone clips during the month, using a one-page shot list."
+        "title": "Collect archive",
+        "desc": "Round up any past content that needs to be edited."
       },
       {
         "num": "4",
@@ -213,7 +220,7 @@
       },
       {
         "num": "5",
-        "title": "Report",
+        "title": "Analytics report",
         "desc": "End-of-month note on what performed best and what to do next month."
       }
     ]
@@ -279,8 +286,14 @@
         "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-allstar-red-carpet.jpg"
       },
       {
-        "title": "Restaurant shoot",
-        "desc": "Behind the scenes",
+        "title": "Your 3rd Spot",
+        "desc": "Bar promo",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-3rd-spot.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-3rd-spot.jpg"
+      },
+      {
+        "title": "Bread and Butterfly",
+        "desc": "Chef Demetrius Brown, 11Alive+ Uncomfortable Conversations",
         "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-restaurant-shoot.mp4",
         "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-restaurant-shoot.jpg"
       },
@@ -297,30 +310,25 @@
         "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mow-gala-2.jpg"
       },
       {
-        "title": "Atlanta Film Society red carpet",
-        "desc": "Arrivals",
-        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-afs-arrivals.mp4",
-        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-afs-arrivals.jpg"
-      },
-      {
         "title": "MLB All-Star red carpet",
         "desc": "Mascot walk",
         "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-allstar-mascot.mp4",
         "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-allstar-mascot.jpg"
       },
       {
-        "title": "Mood Fabrics fashion show",
+        "title": "Mood Fabrics store opening in Atlanta",
         "desc": "Shops at Buckhead",
         "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-mood-runway.mp4",
         "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mood-runway.jpg"
       },
       {
-        "title": "Charity event with Marlo Hampton",
+        "title": "Charity event with former Atlanta Housewife Marlo Hampton",
         "desc": "Vendor booths",
         "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-charity-booths.mp4",
         "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-charity-booths.jpg"
       }
-    ]
+    ],
+    "showRecent": false
   },
   "founder": {
     "kicker": "About",
@@ -330,12 +338,12 @@
     "badges": [
       "Emmy-nominated ×2",
       "Murrow Award winner",
-      "Vertical video producer",
-      "Former bartender"
+      "Content Growth Leader"
     ],
     "paragraphs": [
-      "I'm a network-level vertical video producer: Regional Murrow Award winner and two-time Southeast Emmy nominee.",
-      "I also bartended, so I know how restaurants and bars actually run.",
+      "I'm the person people call when they need content to scale. I've worked in media for nearly 10 years, currently at the corporate level, helping lead the biggest moments in the nation and amplify stories in their local communities.",
+      "With all that, I'm directing my skills at my own backyard to help amazing businesses and emerging events get the attention they deserve.",
+      "If you've got a backlog of content that needs editing, or none at all, I'm your call.",
       "I take a limited number of monthly clients so every account gets real attention."
     ],
     "ctaLabel": "Get a quote",
@@ -366,7 +374,7 @@
       },
       {
         "q": "What's the minimum commitment?",
-        "a": "3 months on any monthly plan, then month to month. Billed monthly, in advance, on autopay. The Big Night and add-ons don't require a monthly plan."
+        "a": "2 months on any monthly plan, then month to month. Billed monthly, in advance, on autopay. Big Nights and Viral Launch and add-ons don't require a monthly plan."
       },
       {
         "q": "Do you only work with restaurants?",
