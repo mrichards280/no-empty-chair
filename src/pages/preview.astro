@@ -77,7 +77,7 @@ const year = new Date().getFullYear();
   <section id="why">
     <div class="wrap">
       <div class="sec-head">
-        <div class="kicker">{c.whatItIs.kicker}</div>
+        {c.whatItIs.kicker ? <div class="kicker">{c.whatItIs.kicker}</div> : null}
         <h2>{c.whatItIs.title}</h2>
         {c.whatItIs.intro ? <p>{c.whatItIs.intro}</p> : null}
       </div>

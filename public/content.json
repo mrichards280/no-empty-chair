@@ -25,6 +25,13 @@
         "caption": "MLB All-Star red carpet"
       },
       {
+        "src": "/hero/afs-arrival.jpg",
+        "alt": "A couple posing on the Atlanta Film Society step-and-repeat",
+        "pos": "40% 40%",
+        "posMobile": "30% 35%",
+        "caption": "Atlanta Film Society red carpet"
+      },
+      {
         "src": "/hero/market-vendors.jpg",
         "alt": "Two women posing in a clothing booth at a charity event with Marlo Hampton",
         "pos": "55% 40%",
@@ -32,11 +39,18 @@
         "caption": "Charity event with Marlo Hampton"
       },
       {
-        "src": "/hero/afs-arrival.jpg",
-        "alt": "A couple posing on the Atlanta Film Society step-and-repeat",
-        "pos": "40% 40%",
-        "posMobile": "30% 35%",
-        "caption": "Atlanta Film Society red carpet"
+        "src": "/hero/mood-fabrics.jpg",
+        "alt": "Model in a striped dress posing beside fabric walls at the Mood Fabrics store opening",
+        "pos": "65% 45%",
+        "posMobile": "88% 40%",
+        "caption": "Mood Fabrics store opening"
+      },
+      {
+        "src": "/hero/pro-headshot.jpg",
+        "alt": "Portrait of Makayla Richards",
+        "pos": "50% 30%",
+        "posMobile": "50% 25%",
+        "caption": "Makayla Richards"
       },
       {
         "src": "/hero/mlb-pressline.jpg",
@@ -46,11 +60,11 @@
         "caption": "MLB All-Star press line"
       },
       {
-        "src": "/hero/mood-fabrics.jpg",
-        "alt": "Model in a striped dress posing beside fabric walls at the Mood Fabrics store opening",
-        "pos": "65% 45%",
-        "posMobile": "88% 40%",
-        "caption": "Mood Fabrics store opening, Shops at Buckhead"
+        "src": "/hero/afs-red-dress.jpg",
+        "alt": "Guest in a red dress posing on the Atlanta Film Society red carpet",
+        "pos": "60% 35%",
+        "posMobile": "72% 30%",
+        "caption": "Atlanta Film Society red carpet"
       },
       {
         "src": "/hero/market-cupcakes.jpg",
@@ -60,11 +74,46 @@
         "caption": "Charity event with Marlo Hampton"
       },
       {
-        "src": "/hero/braves-mural.jpg",
-        "alt": "Blooper mural at the Braves clubhouse",
-        "pos": "45% 40%",
-        "posMobile": "42% 35%",
-        "caption": "Braves clubhouse"
+        "src": "/hero/mood-crowd.jpg",
+        "alt": "Guests shopping the fabric wall at the Mood Fabrics store opening",
+        "pos": "50% 45%",
+        "posMobile": "50% 45%",
+        "caption": "Mood Fabrics store opening"
+      },
+      {
+        "src": "/hero/host-momocon.jpg",
+        "alt": "Makayla Richards hosting MomoCon coverage in front of the MomoCon set",
+        "pos": "60% 40%",
+        "posMobile": "72% 40%",
+        "caption": "Hosting MomoCon coverage, 11Alive"
+      },
+      {
+        "src": "/hero/mlb-wide.jpg",
+        "alt": "Fans lining the MLB All-Star Red Carpet Show barricades",
+        "pos": "50% 50%",
+        "posMobile": "35% 50%",
+        "caption": "MLB All-Star red carpet"
+      },
+      {
+        "src": "/hero/afs-group.jpg",
+        "alt": "A group of six posing on the Atlanta Film Society step-and-repeat",
+        "pos": "45% 45%",
+        "posMobile": "45% 40%",
+        "caption": "Atlanta Film Society red carpet"
+      },
+      {
+        "src": "/hero/charity-racks.jpg",
+        "alt": "Clothing racks and tables at a charity event with Marlo Hampton",
+        "pos": "50% 45%",
+        "posMobile": "55% 45%",
+        "caption": "Charity event with Marlo Hampton"
+      },
+      {
+        "src": "/hero/mood-shop.jpg",
+        "alt": "Guests mingling inside the Mood Fabrics store opening",
+        "pos": "50% 45%",
+        "posMobile": "45% 45%",
+        "caption": "Mood Fabrics store opening"
       }
     ],
     "wordmark": "No Empty Chair"
@@ -75,8 +124,8 @@
     "tail": " prove it."
   },
   "whatItIs": {
-    "kicker": "Packages and services",
-    "title": "Catching you up on content so you're alive online",
+    "kicker": "",
+    "title": "Your social, active and up to date",
     "includedTitle": "Included",
     "included": [
       "In-person shoot at your location, gathering fresh content",
@@ -282,8 +331,8 @@
       {
         "title": "MLB All-Star red carpet",
         "desc": "Truist Park",
-        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-allstar-red-carpet.mp4",
-        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-allstar-red-carpet.jpg"
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/so_9,ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-allstar-red-carpet.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_10,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-allstar-red-carpet.jpg"
       },
       {
         "title": "Your 3rd Spot",
@@ -304,22 +353,22 @@
         "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mow-gala-1.jpg"
       },
       {
-        "title": "Meals on Wheels Atlanta gala",
-        "desc": "Guest arrivals",
-        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-mow-gala-2.mp4",
-        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mow-gala-2.jpg"
+        "title": "Atlanta Film Society red carpet",
+        "desc": "Arrivals",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/v1797039617/no-empty-chair/site/work-afs-arrivals.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/v1797039617/no-empty-chair/site/work-afs-arrivals.jpg"
       },
       {
         "title": "MLB All-Star red carpet",
-        "desc": "Mascot walk",
-        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-allstar-mascot.mp4",
-        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-allstar-mascot.jpg"
+        "desc": "Arrivals",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-allstar-arrivals.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-allstar-arrivals.jpg"
       },
       {
-        "title": "Mood Fabrics store opening in Atlanta",
-        "desc": "Shops at Buckhead",
-        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-mood-runway.mp4",
-        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-mood-runway.jpg"
+        "title": "Fashion show at Shops at Buckhead",
+        "desc": "Runway",
+        "video": "https://res.cloudinary.com/djrmz717j/video/upload/ac_none,ar_9:16,c_fill,q_auto,vc_h264,w_540/no-empty-chair/site/work-fashion-show.mp4",
+        "poster": "https://res.cloudinary.com/djrmz717j/video/upload/so_1,ar_9:16,c_fill,f_auto,q_auto,w_540/no-empty-chair/site/work-fashion-show.jpg"
       },
       {
         "title": "Charity event with former Atlanta Housewife Marlo Hampton",
