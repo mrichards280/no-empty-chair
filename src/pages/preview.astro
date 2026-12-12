@@ -73,9 +73,23 @@ const year = new Date().getFullYear();
   {/* Line-art chairs filling with pastel figures — "no empty chair" */}
   <ChairsFilling />
 
+  {/* STORY ROW: jumps to each section */}
+  {c.stories?.length ? (
+    <nav class="stories" aria-label="Page sections">
+      <ul>
+        {c.stories.map((st) => (
+          <li><a href={st.href}><span class="story-ring"><img src={st.img} alt="" loading="lazy" decoding="async" /></span><span class="story-label">{st.label}</span></a></li>
+        ))}
+      </ul>
+    </nav>
+  ) : null}
+
   {/* WHAT IT IS */}
-  <section id="why">
+  <section id="why" class="feed">
     <div class="wrap">
+      <article class="post">
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Services</small></span></header>
+        <div class="post-body">
       <div class="sec-head">
         {c.whatItIs.kicker ? <div class="kicker">{c.whatItIs.kicker}</div> : null}
         <h2>{c.whatItIs.title}</h2>
@@ -86,12 +100,17 @@ const year = new Date().getFullYear();
         <ul>{c.whatItIs.included.map((x) => <li>{x}</li>)}</ul>
       </div>
       {c.whatItIs.note ? <p class="included-note">{c.whatItIs.note}</p> : null}
+            </div>
+      </article>
     </div>
   </section>
 
   {/* WHO IT'S FOR */}
-  <section id="segments">
+  <section id="segments" class="feed">
     <div class="wrap">
+      <article class="post">
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Who it's for</small></span></header>
+        <div class="post-body">
       <div class="sec-head">
         <div class="kicker">{c.segments.kicker}</div>
         <h2>{c.segments.title}</h2>
@@ -106,12 +125,17 @@ const year = new Date().getFullYear();
           </div>
         ))}
       </div>
+            </div>
+      </article>
     </div>
   </section>
 
   {/* SERVICES & PRICING */}
-  <section id="services">
+  <section id="services" class="feed">
     <div class="wrap">
+      <article class="post">
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Pricing</small></span></header>
+        <div class="post-body">
       <div class="sec-head">
         <div class="kicker">{c.services.kicker}</div>
         <h2>{c.services.title}</h2>
@@ -169,12 +193,17 @@ const year = new Date().getFullYear();
         <h3 style="font-family:Marcellus,serif;font-size:20px;color:var(--plum);margin-bottom:8px">{c.services.premium.title}</h3>
         <p style="font-size:14.5px;color:var(--plum-soft);margin:0">{c.services.premium.desc}</p>
       </div>
+            </div>
+      </article>
     </div>
   </section>
 
   {/* RESULTS + WORK (merged) */}
-  <section id="proof">
+  <section id="proof" class="feed">
     <div class="wrap">
+      <article class="post">
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Work</small></span></header>
+        <div class="post-body">
       <div class="sec-head">
         <div class="kicker">{c.proof.kicker}</div>
         <h2>{c.proof.title}</h2>
@@ -241,12 +270,17 @@ const year = new Date().getFullYear();
           </ul>
         </>
       ) : null}
+            </div>
+      </article>
     </div>
   </section>
 
   {/* FOUNDER */}
-  <section id="about" class="founder">
+  <section id="about" class="feed founder">
     <div class="wrap">
+      <article class="post">
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>About</small></span></header>
+        <div class="post-body">
       <div class="portrait">
         {c.founder.photo ? <img src={c.founder.photo} alt={c.founder.name} /> : <div class="mono">{c.founder.monogram}</div>}
       </div>
@@ -259,12 +293,17 @@ const year = new Date().getFullYear();
         {c.founder.paragraphs.map((p) => <p>{p}</p>)}
         <a href={c.founder.ctaHref} class="btn dark" style="margin-top:12px">{c.founder.ctaLabel}</a>
       </div>
+            </div>
+      </article>
     </div>
   </section>
 
   {/* PROCESS */}
-  <section id="process">
+  <section id="process" class="feed">
     <div class="wrap">
+      <article class="post">
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>How it works</small></span></header>
+        <div class="post-body">
       <div class="sec-head">
         <div class="kicker">{c.process.kicker}</div>
         <h2>{c.process.title}</h2>
@@ -278,13 +317,18 @@ const year = new Date().getFullYear();
           </div>
         ))}
       </div>
+            </div>
+      </article>
     </div>
   </section>
 
   {/* OBJECTION HANDLING */}
   {c.objection ? (
-    <section id="objection">
+    <section id="objection" class="feed">
       <div class="wrap">
+      <article class="post">
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>Why not AI?</small></span></header>
+        <div class="post-body">
         <div class="sec-head">
           <div class="kicker">{c.objection.kicker}</div>
           <h2>{c.objection.title}</h2>
@@ -293,14 +337,19 @@ const year = new Date().getFullYear();
           {c.objection.paragraphs.map((p) => <p>{p}</p>)}
         </div>
         {c.objection.oneLiner ? <div class="retainer-note"><b>{c.objection.oneLiner}</b></div> : null}
-      </div>
+              </div>
+      </article>
+    </div>
     </section>
   ) : null}
 
   {/* FAQ — static copy + tiny enhancement script (see script below) */}
   {c.faq ? (
-    <section id="faq">
+    <section id="faq" class="feed">
       <div class="wrap">
+      <article class="post">
+        <header class="post-head"><span class="post-av" aria-hidden="true"><ChairMark size={22} /></span><span class="post-who"><b>noemptychair</b><small>FAQ</small></span></header>
+        <div class="post-body">
         <div class="sec-head">
           <div class="kicker">{c.faq.kicker}</div>
           <h2>{c.faq.title}</h2>
@@ -319,7 +368,9 @@ const year = new Date().getFullYear();
             </div>
           ))}
         </div>
-      </div>
+              </div>
+      </article>
+    </div>
     </section>
   ) : null}
 

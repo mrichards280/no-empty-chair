@@ -401,6 +401,40 @@ html.intro-done .hero .actions { animation: none; }
 .plan-inc { font-size: 13px; font-weight: 600; color: var(--plum); margin: 0 0 6px; }
 .price-note { font-size: 13px; color: var(--plum-soft); margin: 0 0 10px; }
 
+
+/* social-feed layout below the hero: story row + post cards */
+.stories { position: static; z-index: auto; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; padding: 30px 0 6px; }
+.stories ul { list-style: none; margin: 0; padding: 4px var(--gutter) 8px; display: flex; gap: 18px; justify-content: center; overflow-x: auto; scrollbar-width: none; }
+.stories ul::-webkit-scrollbar { display: none; }
+.stories a { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: var(--plum); width: 80px; }
+.story-ring { display: block; width: 74px; height: 74px; border-radius: 50%; padding: 3px; background: conic-gradient(from 210deg, var(--rose), var(--gold), var(--plum-soft), var(--rose)); transition: transform .2s ease; }
+.story-ring img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid var(--cream); }
+.stories a:hover .story-ring { transform: scale(1.05); }
+.stories a:focus-visible { outline: 2px solid var(--rose); outline-offset: 4px; border-radius: 12px; }
+.story-label { font-size: 12.5px; font-weight: 500; text-align: center; line-height: 1.25; }
+section.feed { padding: 16px 0; scroll-margin-top: 80px; }
+section.feed > .wrap { max-width: 780px; }
+.post { background: rgba(255, 253, 251, 0.86); border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 10px 30px rgba(65, 54, 69, 0.08); overflow: hidden; }
+.post-head { display: flex; align-items: center; gap: 10px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+.post-av { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--white); box-shadow: 0 0 0 2px var(--rose); flex: none; }
+.post-who b { display: block; font: 600 14px/1.2 "Inter", sans-serif; color: var(--ink); }
+.post-who small { display: block; font-size: 12px; color: var(--muted); }
+.post-body { padding: 26px 24px 24px; }
+section.feed .sec-head { text-align: left; max-width: none; margin: 0 0 22px; }
+section.feed .sec-head h2 { font-size: clamp(26px, 3.4vw, 34px); }
+section.feed .svc { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+section.feed .clips { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+section.feed .proc-5 { grid-template-columns: 1fr; gap: 12px; }
+section.feed .included { max-width: none; }
+section.feed .included-note { text-align: left; max-width: none; }
+@media (max-width: 760px) {
+  .stories ul { justify-content: flex-start; }
+  section.feed { padding: 10px 0; }
+  section.feed > .wrap { padding-left: 12px; padding-right: 12px; }
+  .post-body { padding: 20px 16px 18px; }
+  section.feed .svc { grid-template-columns: 1fr; }
+}
+
 /* past-work clips */
 .clips-title { font-size: 22px; text-align: center; margin: 56px 0 20px; }
 .clips { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }

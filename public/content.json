@@ -472,5 +472,42 @@
     "successBody": "You're officially on the No Empty Chair radar. Keep an eye on your inbox, a reply is coming soon.",
     "delaySeconds": 8,
     "reopenLabel": "On our radar?"
-  }
+  },
+  "stories": [
+    {
+      "label": "Services",
+      "href": "#why",
+      "img": "/hero/afs-filming.jpg"
+    },
+    {
+      "label": "Who it's for",
+      "href": "#segments",
+      "img": "/hero/market-vendors.jpg"
+    },
+    {
+      "label": "Pricing",
+      "href": "#services",
+      "img": "/hero/mlb-pressline.jpg"
+    },
+    {
+      "label": "Work",
+      "href": "#proof",
+      "img": "/hero/mlb-mascot.jpg"
+    },
+    {
+      "label": "About",
+      "href": "#about",
+      "img": "/hero/pro-headshot.jpg"
+    },
+    {
+      "label": "How it works",
+      "href": "#process",
+      "img": "/hero/mood-crowd.jpg"
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq",
+      "img": "/hero/host-momocon.jpg"
+    }
+  ]
 }
