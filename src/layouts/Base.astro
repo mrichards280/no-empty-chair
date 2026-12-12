@@ -185,6 +185,17 @@ const jsonLd = {
       <input type="text" name="bot-field" />
     </form>
 
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
+      <input type="text" name="name" />
+      <input type="text" name="business" />
+      <input type="text" name="business_type" />
+      <input type="text" name="interest" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <textarea name="message"></textarea>
+      <input type="text" name="bot-field" />
+    </form>
+
     <slot />
     <!-- Layout "Arrange" tool: only appears with ?edit or when enabled from /admin -->
     <script src="/demos/_tinker.js" defer></script>

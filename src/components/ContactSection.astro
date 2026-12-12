@@ -1,5 +1,5 @@
 ---
-// Contact section, vanilla (no React). Posts to the `contact` Netlify function.
+// Contact section, vanilla (no React). Submits to the Netlify Forms "contact" form.
 const { contact } = Astro.props;
 ---
 <section id="contact" class="cta">
@@ -12,6 +12,7 @@ const { contact } = Astro.props;
     </p>
 
     <form class="cform" data-contact-form>
+      <p hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
       {contact.formHeading ? <div style="font-family:Marcellus,serif;font-size:20px;color:var(--plum);text-align:center">{contact.formHeading}</div> : null}
       <label class="visually-hidden" for="nec-contact-name">Your name</label>
       <input id="nec-contact-name" name="name" autocomplete="name" required placeholder="Your name" />
@@ -57,20 +58,21 @@ const { contact } = Astro.props;
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       setStatus("Sending…");
-      var data = {
-        name: form.name.value,
-        business: form.business.value,
-        business_type: form.business_type.value,
-        interest: form.interest.value,
-        email: form.email.value,
-        phone: form.phone.value,
-        message: form.message.value,
+      if (form.elements["bot-field"] && form.elements["bot-field"].value) return;
+      var pairs = {
+        "form-name": "contact",
+        "bot-field": "",
+        name: form.elements["name"].value,
+        business: form.elements["business"].value,
+        business_type: form.elements["business_type"].value,
+        interest: form.elements["interest"].value,
+        email: form.elements["email"].value,
+        phone: form.elements["phone"].value,
+        message: form.elements["message"].value,
       };
-      fetch("/.netlify/functions/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
-      })
+      var body = Object.keys(pairs).map(function (k) { return encodeURIComponent(k) + "=" + encodeURIComponent(pairs[k]); }).join("&");
+      // Netlify Forms stores every submission (Forms tab) and sends the email notification.
+      fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body })
         .then(function (r) { if (!r.ok) throw new Error(); form.reset(); setStatus("Thank you. I'll be in touch soon."); })
         .catch(function () { setStatus("Something went wrong. Please email me directly."); });
     });

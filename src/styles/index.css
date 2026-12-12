@@ -377,7 +377,7 @@ html.intro-done .hero .actions { animation: none; }
 .hero-tag { display: flex; justify-content: space-between; gap: 10px; margin-top: 18px; font-family: "Inter", sans-serif; font-weight: 500; font-size: clamp(11px, 1.05vw, 14px); letter-spacing: 0.2em; text-transform: uppercase; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45); }
 .hero-cap { position: absolute; z-index: 1; left: 20px; bottom: 20px; margin: 0; padding: 9px 16px; border-radius: 999px; background: rgba(251, 243, 238, 0.92); color: var(--plum); font-size: 13px; font-weight: 500; }
 @media (max-width: 760px) {
-  .hero-card { height: 78vh; min-height: 480px; border-radius: 22px; }
+  .hero-card { height: auto; min-height: 0; aspect-ratio: 4 / 5; border-radius: 22px; }
   .hero-word { font-size: clamp(40px, 12.5vw, 64px); }
   .hero-tag { letter-spacing: 0.16em; gap: 6px; flex-wrap: wrap; justify-content: center; column-gap: 10px; }
   .hero-cap { left: 14px; bottom: 14px; font-size: 12px; }

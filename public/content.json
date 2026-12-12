@@ -14,49 +14,49 @@
         "src": "/hero/afs-filming.jpg",
         "alt": "Makayla Richards filming an interview on her phone at an Atlanta Film Society red carpet",
         "pos": "70% 40%",
-        "posMobile": "72% 35%",
+        "posMobile": "68% 40%",
         "caption": "Atlanta Film Society red carpet"
       },
       {
         "src": "/hero/mlb-mascot.jpg",
         "alt": "Rangers mascot strutting the MLB All-Star red carpet past cheering fans",
         "pos": "50% 45%",
-        "posMobile": "50% 40%",
+        "posMobile": "50% 35%",
         "caption": "MLB All-Star red carpet"
       },
       {
         "src": "/hero/afs-arrival.jpg",
         "alt": "A couple posing on the Atlanta Film Society step-and-repeat",
         "pos": "40% 40%",
-        "posMobile": "30% 35%",
+        "posMobile": "72% 35%",
         "caption": "Atlanta Film Society red carpet"
       },
       {
         "src": "/hero/market-vendors.jpg",
         "alt": "Two women posing in a clothing booth at a charity event with Marlo Hampton",
         "pos": "55% 40%",
-        "posMobile": "52% 35%",
+        "posMobile": "50% 35%",
         "caption": "Charity event with Marlo Hampton"
       },
       {
         "src": "/hero/mood-fabrics.jpg",
         "alt": "Model in a striped dress posing beside fabric walls at the Mood Fabrics store opening",
         "pos": "65% 45%",
-        "posMobile": "88% 40%",
+        "posMobile": "100% 40%",
         "caption": "Mood Fabrics store opening"
       },
       {
         "src": "/hero/pro-headshot.jpg",
         "alt": "Portrait of Makayla Richards",
         "pos": "50% 30%",
-        "posMobile": "50% 25%",
+        "posMobile": "50% 30%",
         "caption": "Makayla Richards"
       },
       {
         "src": "/hero/mlb-pressline.jpg",
         "alt": "Press line with microphones and cameras at the MLB All-Star red carpet",
         "pos": "55% 45%",
-        "posMobile": "60% 40%",
+        "posMobile": "59% 45%",
         "caption": "MLB All-Star press line"
       },
       {
@@ -70,7 +70,7 @@
         "src": "/hero/market-cupcakes.jpg",
         "alt": "Boxes of apple-shaped pastries at a charity event with Marlo Hampton",
         "pos": "45% 50%",
-        "posMobile": "40% 50%",
+        "posMobile": "32% 50%",
         "caption": "Charity event with Marlo Hampton"
       },
       {
@@ -84,14 +84,14 @@
         "src": "/hero/host-momocon.jpg",
         "alt": "Makayla Richards hosting MomoCon coverage in front of the MomoCon set",
         "pos": "60% 40%",
-        "posMobile": "72% 40%",
+        "posMobile": "95% 35%",
         "caption": "Hosting MomoCon coverage, 11Alive"
       },
       {
         "src": "/hero/mlb-wide.jpg",
         "alt": "Fans lining the MLB All-Star Red Carpet Show barricades",
         "pos": "50% 50%",
-        "posMobile": "35% 50%",
+        "posMobile": "32% 50%",
         "caption": "MLB All-Star red carpet"
       },
       {
@@ -105,14 +105,14 @@
         "src": "/hero/charity-racks.jpg",
         "alt": "Clothing racks and tables at a charity event with Marlo Hampton",
         "pos": "50% 45%",
-        "posMobile": "55% 45%",
+        "posMobile": "50% 45%",
         "caption": "Charity event with Marlo Hampton"
       },
       {
         "src": "/hero/mood-shop.jpg",
         "alt": "Guests mingling inside the Mood Fabrics store opening",
         "pos": "50% 45%",
-        "posMobile": "45% 45%",
+        "posMobile": "50% 45%",
         "caption": "Mood Fabrics store opening"
       }
     ],
@@ -477,37 +477,44 @@
     {
       "label": "Services",
       "href": "#why",
-      "img": "/hero/afs-filming.jpg"
+      "img": "/hero/afs-filming.jpg",
+      "pos": "62% 40%"
     },
     {
       "label": "Who it's for",
       "href": "#segments",
-      "img": "/hero/market-vendors.jpg"
+      "img": "/hero/market-vendors.jpg",
+      "pos": "50% 35%"
     },
     {
       "label": "Pricing",
       "href": "#services",
-      "img": "/hero/mlb-pressline.jpg"
+      "img": "/hero/mlb-pressline.jpg",
+      "pos": "55% 45%"
     },
     {
       "label": "Work",
       "href": "#proof",
-      "img": "/hero/mlb-mascot.jpg"
+      "img": "/hero/mlb-mascot.jpg",
+      "pos": "50% 35%"
     },
     {
       "label": "About",
       "href": "#about",
-      "img": "/hero/pro-headshot.jpg"
+      "img": "/hero/pro-headshot.jpg",
+      "pos": "50% 30%"
     },
     {
       "label": "How it works",
       "href": "#process",
-      "img": "/hero/mood-crowd.jpg"
+      "img": "/hero/mood-crowd.jpg",
+      "pos": "50% 45%"
     },
     {
       "label": "FAQ",
       "href": "#faq",
-      "img": "/hero/host-momocon.jpg"
+      "img": "/hero/host-momocon.jpg",
+      "pos": "78% 35%"
     }
   ]
 }

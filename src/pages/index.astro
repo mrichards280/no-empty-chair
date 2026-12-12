@@ -46,8 +46,9 @@ const year = new Date().getFullYear();
       <div class="hero-type">
         <div class="chairmark"><ChairMark size={58} stroke="#fbf3ee" orb="#e6b8c6" /></div>
         <h1>
-          <span class="hero-word">{(() => { const w = (c.hero.wordmark || `${c.brand.name} ${c.brand.nameAccent}`).split(" "); return <>{w.slice(0, -1).join(" ")}<br />{w.at(-1)}</>; })()}</span>
-          <span class="hero-tag">{c.hero.title.split(" ").map((w) => <span>{w}</span>)}</span>
+          <span class="visually-hidden">{`${c.hero.wordmark || "No Empty Chair"}: ${c.hero.title}`}</span>
+          <span class="hero-word" aria-hidden="true">{(() => { const w = (c.hero.wordmark || `${c.brand.name} ${c.brand.nameAccent}`).split(" "); return <>{w.slice(0, -1).join(" ")}<br />{w.at(-1)}</>; })()}</span>
+          <span class="hero-tag" aria-hidden="true">{c.hero.title.split(" ").map((w) => <span>{w}</span>)}</span>
         </h1>
       </div>
       {c.hero.slides[0].caption ? <p class="hero-cap" data-hero-cap>{c.hero.slides[0].caption}</p> : null}
@@ -78,7 +79,7 @@ const year = new Date().getFullYear();
     <nav class="stories" aria-label="Page sections">
       <ul>
         {c.stories.map((st) => (
-          <li><a href={st.href}><span class="story-ring"><img src={st.img} alt="" loading="lazy" decoding="async" /></span><span class="story-label">{st.label}</span></a></li>
+          <li><a href={st.href}><span class="story-ring"><img src={st.img} alt="" loading="lazy" decoding="async" style={st.pos ? `object-position:${st.pos}` : undefined} /></span><span class="story-label">{st.label}</span></a></li>
         ))}
       </ul>
     </nav>
